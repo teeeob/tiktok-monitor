@@ -137,7 +137,7 @@
     "dernierenouvelle": "7712546644188761377",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7713222385310207271",
+    "neratepaslinfo": "7713544686945832225",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7712482695162400033",
@@ -161,7 +161,7 @@
     "hgdjvnfei18": "7711026353348381985",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
-    "laffaire_france": "7713344861595897127",
+    "laffaire_france": "7713547093578681639",
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
@@ -203,58 +203,6 @@
     "nextenews": "7712607514625412385"
   },
   "pending": [
-    {
-      "handle": "journalfrancetv",
-      "video_id": "7713468884648578337",
-      "url": "https://www.tiktok.com/@journalfrancetv/video/7713468884648578337",
-      "detected_at": "2026-11-29T05:59:21+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 6071,
-        "likes": 82,
-        "comments": 7,
-        "shares": 8
-      }
-    },
-    {
-      "handle": "rembobine.film",
-      "video_id": "7713469325419629857",
-      "url": "https://www.tiktok.com/@rembobine.film/video/7713469325419629857",
-      "detected_at": "2026-11-29T06:00:54+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 294,
-        "likes": 4,
-        "comments": 2,
-        "shares": 1
-      }
-    },
     {
       "handle": "flashactufr1",
       "video_id": "7713425809741974806",
@@ -319,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 336,
-        "likes": 12,
+        "views": 478,
+        "likes": 16,
         "comments": 1,
         "shares": 1
       }
@@ -642,6 +590,58 @@
         "views": 61,
         "likes": 3,
         "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7713544686945832225",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7713544686945832225",
+      "detected_at": "2026-11-29T10:53:03+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 57,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "laffaire_france",
+      "video_id": "7713547093578681639",
+      "url": "https://www.tiktok.com/@laffaire_france/video/7713547093578681639",
+      "detected_at": "2026-11-29T11:02:20+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 8,
+        "likes": 3,
+        "comments": 0,
         "shares": 0
       }
     }
