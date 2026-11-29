@@ -27,7 +27,7 @@
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
     "askyp.france": "7706770843677773088",
-    "infofrance.tv": "7713375077395336481",
+    "infofrance.tv": "7713729077999439137",
     "mediaflix": "7712864103215287591",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
@@ -154,7 +154,7 @@
     "actuplus_info": "7712120950329789735",
     "leradar.fr33": "7713560744683457825",
     "lepointactuu": "7704694550404566305",
-    "logikinfo": "7696790052050881814",
+    "logikinfo": "7713729032294124839",
     "faits.divers.fr5": "7713526994348035361",
     "qur__6yy": "7705353751208430881",
     "info.direct44": "7713297847394864423",
@@ -203,58 +203,6 @@
     "nextenews": "7713652000696716583"
   },
   "pending": [
-    {
-      "handle": "laffaire_france",
-      "video_id": "7713651836120534305",
-      "url": "https://www.tiktok.com/@laffaire_france/video/7713651836120534305",
-      "detected_at": "2026-11-29T17:48:47+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 180889,
-        "likes": 4429,
-        "comments": 333,
-        "shares": 907
-      }
-    },
-    {
-      "handle": "nextenews",
-      "video_id": "7713652000696716583",
-      "url": "https://www.tiktok.com/@nextenews/video/7713652000696716583",
-      "detected_at": "2026-11-29T17:49:25+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1398,
-        "likes": 30,
-        "comments": 2,
-        "shares": 0
-      }
-    },
     {
       "handle": "actualitetiktok61",
       "video_id": "7713660207074659623",
@@ -397,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,9 +353,9 @@
         }
       ],
       "last_stats": {
-        "views": 204,
-        "likes": 5,
-        "comments": 0,
+        "views": 596,
+        "likes": 9,
+        "comments": 3,
         "shares": 0
       }
     },
@@ -423,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 4882,
-        "likes": 171,
-        "comments": 9,
-        "shares": 2
+        "views": 7495,
+        "likes": 299,
+        "comments": 21,
+        "shares": 3
       }
     },
     {
@@ -445,7 +393,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 84,
-        "likes": 2,
+        "views": 339,
+        "likes": 7,
         "comments": 0,
-        "shares": 1
+        "shares": 2
       }
     },
     {
@@ -471,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,9 +431,9 @@
         }
       ],
       "last_stats": {
-        "views": 146,
-        "likes": 12,
-        "comments": 1,
+        "views": 193,
+        "likes": 14,
+        "comments": 2,
         "shares": 0
       }
     },
@@ -513,6 +461,58 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "infofrance.tv",
+      "video_id": "7713729077999439137",
+      "url": "https://www.tiktok.com/@infofrance.tv/video/7713729077999439137",
+      "detected_at": "2026-11-29T22:48:34+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 372,
+        "likes": 12,
+        "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "logikinfo",
+      "video_id": "7713729032294124839",
+      "url": "https://www.tiktok.com/@logikinfo/video/7713729032294124839",
+      "detected_at": "2026-11-29T22:48:24+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 19,
+        "likes": 3,
+        "comments": 1,
+        "shares": 15
       }
     }
   ]
