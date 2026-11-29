@@ -161,7 +161,7 @@
     "hgdjvnfei18": "7711026353348381985",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
-    "laffaire_france": "7713547093578681639",
+    "laffaire_france": "7713651836120534305",
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
@@ -200,35 +200,9 @@
     "elyainfo": "7711622085944069409",
     "actufiles.fr": "7713290867787828513",
     "rembobine.film": "7713570202985827623",
-    "nextenews": "7712607514625412385"
+    "nextenews": "7713652000696716583"
   },
   "pending": [
-    {
-      "handle": "lemondeact",
-      "video_id": "7713571632354282791",
-      "url": "https://www.tiktok.com/@lemondeact/video/7713571632354282791",
-      "detected_at": "2026-11-29T12:37:32+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 480,
-        "likes": 9,
-        "comments": 5,
-        "shares": 0
-      }
-    },
     {
       "handle": "univers_doc",
       "video_id": "7713582200112844071",
@@ -512,6 +486,58 @@
         "views": 43,
         "likes": 5,
         "comments": 3,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "laffaire_france",
+      "video_id": "7713651836120534305",
+      "url": "https://www.tiktok.com/@laffaire_france/video/7713651836120534305",
+      "detected_at": "2026-11-29T17:48:47+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 90,
+        "likes": 6,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "nextenews",
+      "video_id": "7713652000696716583",
+      "url": "https://www.tiktok.com/@nextenews/video/7713652000696716583",
+      "detected_at": "2026-11-29T17:49:25+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 342,
+        "likes": 10,
+        "comments": 0,
         "shares": 0
       }
     }
