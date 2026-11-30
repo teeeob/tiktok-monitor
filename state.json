@@ -84,7 +84,7 @@
     "actufrance98": "7680998138773130528",
     "lesignal.fr": "7672033344347016481",
     "actunews_tv": "7653174359816686880",
-    "actufrance_14": "7713565247080090919",
+    "actufrance_14": "7713847563778133281",
     "actualitgeo": "7626086707489787158",
     "buzzalerte": "7712245775190838567",
     "alarmeinfos": "7660874459221478688",
@@ -203,32 +203,6 @@
     "nextenews": "7713652000696716583"
   },
   "pending": [
-    {
-      "handle": "actupasnet",
-      "video_id": "7713767978822683943",
-      "url": "https://www.tiktok.com/@actupasnet/video/7713767978822683943",
-      "detected_at": "2026-11-30T01:20:06+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 212,
-        "likes": 14,
-        "comments": 0,
-        "shares": 0
-      }
-    },
     {
       "handle": "minutepeople.fr",
       "video_id": "7713786802611473703",
@@ -393,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -405,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 129,
-        "likes": 5,
-        "comments": 0,
-        "shares": 1
+        "views": 7015,
+        "likes": 121,
+        "comments": 7,
+        "shares": 46
       }
     },
     {
@@ -416,6 +390,32 @@
       "video_id": "7713832595150212385",
       "url": "https://www.tiktok.com/@journalfrancetv/video/7713832595150212385",
       "detected_at": "2026-11-30T05:30:26+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 3664,
+        "likes": 52,
+        "comments": 0,
+        "shares": 32
+      }
+    },
+    {
+      "handle": "actufrance_14",
+      "video_id": "7713847563778133281",
+      "url": "https://www.tiktok.com/@actufrance_14/video/7713847563778133281",
+      "detected_at": "2026-11-30T06:28:26+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -431,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 1282,
-        "likes": 23,
+        "views": 24,
+        "likes": 4,
         "comments": 0,
-        "shares": 14
+        "shares": 0
       }
     }
   ]
