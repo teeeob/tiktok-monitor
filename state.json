@@ -149,7 +149,7 @@
     "monsieur_salem": "7701431809762004256",
     "instantpeople": "7707169786832112929",
     "infoexpress35": "7702217911389228321",
-    "minutepeople.fr": "7712613753702862119",
+    "minutepeople.fr": "7713786802611473703",
     "lemondeact": "7713733379941731623",
     "actuplus_info": "7712120950329789735",
     "leradar.fr33": "7713560744683457825",
@@ -367,6 +367,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 116,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "minutepeople.fr",
+      "video_id": "7713786802611473703",
+      "url": "https://www.tiktok.com/@minutepeople.fr/video/7713786802611473703",
+      "detected_at": "2026-11-30T02:32:59+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -379,8 +405,8 @@
         }
       ],
       "last_stats": {
-        "views": 77,
-        "likes": 4,
+        "views": 1,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
