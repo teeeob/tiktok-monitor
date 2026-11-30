@@ -178,7 +178,7 @@
     "actu24h00": "7712899185158212897",
     "linfo24h00": "7709465861785947425",
     "flashinfosoff": "7706854555752959264",
-    "actupasnet": "7713668782459211047",
+    "actupasnet": "7713767978822683943",
     "actualiflash": "7712499623952239911",
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7713370881610747175",
@@ -267,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -275,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 763,
-        "likes": 11,
+        "views": 1284,
+        "likes": 22,
         "comments": 1,
-        "shares": 1
+        "shares": 3
       }
     },
     {
@@ -357,6 +357,32 @@
         "likes": 46,
         "comments": 3,
         "shares": 8
+      }
+    },
+    {
+      "handle": "actupasnet",
+      "video_id": "7713767978822683943",
+      "url": "https://www.tiktok.com/@actupasnet/video/7713767978822683943",
+      "detected_at": "2026-11-30T01:20:06+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 77,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
