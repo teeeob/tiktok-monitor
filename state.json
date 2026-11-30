@@ -154,7 +154,7 @@
     "actuplus_info": "7712120950329789735",
     "leradar.fr33": "7713560744683457825",
     "lepointactuu": "7704694550404566305",
-    "logikinfo": "7696790052050881814",
+    "logikinfo": "7713937561328094503",
     "faits.divers.fr5": "7713874399757208871",
     "qur__6yy": "7705353751208430881",
     "info.direct44": "7713932063338024231",
@@ -203,32 +203,6 @@
     "nextenews": "7713652000696716583"
   },
   "pending": [
-    {
-      "handle": "actufrance36",
-      "video_id": "7713860696454335783",
-      "url": "https://www.tiktok.com/@actufrance36/video/7713860696454335783",
-      "detected_at": "2026-11-30T07:19:23+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 228,
-        "likes": 23,
-        "comments": 1,
-        "shares": 0
-      }
-    },
     {
       "handle": "neratepaslinfo",
       "video_id": "7713867499174923559",
@@ -549,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 233,
-        "likes": 15,
-        "comments": 0,
-        "shares": 2
+        "views": 1281,
+        "likes": 33,
+        "comments": 1,
+        "shares": 31
       }
     },
     {
@@ -575,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,7 +561,7 @@
         }
       ],
       "last_stats": {
-        "views": 3,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "shares": 1
@@ -617,6 +591,32 @@
         "likes": 9,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "logikinfo",
+      "video_id": "7713937561328094503",
+      "url": "https://www.tiktok.com/@logikinfo/video/7713937561328094503",
+      "detected_at": "2026-11-30T12:17:39+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 4,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
