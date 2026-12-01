@@ -50,7 +50,7 @@
     "langlecurieux": "7714066734361152790",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7714262215037046049",
+    "journalfrancetv": "7714285691072417063",
     "ora_418": "7708413510144871712",
     "actufrance36": "7714077664931335463",
     "france24infos": "7713269932947016999",
@@ -84,7 +84,7 @@
     "actufrance98": "7680998138773130528",
     "lesignal.fr": "7672033344347016481",
     "actunews_tv": "7653174359816686880",
-    "actufrance_14": "7713976143656930593",
+    "actufrance_14": "7714281318879710497",
     "actualitgeo": "7626086707489787158",
     "buzzalerte": "7712245775190838567",
     "alarmeinfos": "7660874459221478688",
@@ -128,7 +128,7 @@
     "alerte.min": "7712896460756503841",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7713995890926685473",
+    "remi4max": "7714286794421849377",
     "actud5": "7714248234004204833",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -203,32 +203,6 @@
     "nextenews": "7714026015806278945"
   },
   "pending": [
-    {
-      "handle": "rembobine.film",
-      "video_id": "7714204997243768097",
-      "url": "https://www.tiktok.com/@rembobine.film/video/7714204997243768097",
-      "detected_at": "2026-12-01T05:35:38+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 514,
-        "likes": 21,
-        "comments": 2,
-        "shares": 2
-      }
-    },
     {
       "handle": "zopinfo",
       "video_id": "7714222796338892065",
@@ -565,6 +539,84 @@
         "likes": 1,
         "comments": 0,
         "shares": 7
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7714285691072417063",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7714285691072417063",
+      "detected_at": "2026-12-01T10:48:28+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 312,
+        "likes": 11,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actufrance_14",
+      "video_id": "7714281318879710497",
+      "url": "https://www.tiktok.com/@actufrance_14/video/7714281318879710497",
+      "detected_at": "2026-12-01T10:31:37+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 653,
+        "likes": 29,
+        "comments": 2,
+        "shares": 32
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7714286794421849377",
+      "url": "https://www.tiktok.com/@remi4max/video/7714286794421849377",
+      "detected_at": "2026-12-01T10:52:46+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 6,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
