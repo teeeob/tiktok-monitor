@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actupasnet",
-      "video_id": "7714159293368405281",
-      "url": "https://www.tiktok.com/@actupasnet/video/7714159293368405281",
-      "detected_at": "2026-12-01T02:38:35+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 225,
-        "likes": 12,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
       "handle": "flashactufr1",
       "video_id": "7714170487730965782",
       "url": "https://www.tiktok.com/@flashactufr1/video/7714170487730965782",
@@ -241,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -249,10 +223,10 @@
         }
       ],
       "last_stats": {
-        "views": 104,
-        "likes": 3,
+        "views": 208,
+        "likes": 5,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -341,7 +315,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -353,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 213,
-        "likes": 8,
+        "views": 1548,
+        "likes": 26,
         "comments": 0,
-        "shares": 0
+        "shares": 6
       }
     },
     {
@@ -367,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 181,
-        "likes": 15,
-        "comments": 0,
-        "shares": 0
+        "views": 4247,
+        "likes": 65,
+        "comments": 4,
+        "shares": 22
       }
     }
   ]
