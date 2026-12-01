@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7714222796338892065",
+    "zopinfo": "7714278907578518823",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7714243358624943399",
     "actuchrono60": "7713356514118929697",
@@ -42,7 +42,7 @@
     "lejournal.actu2": "7714004968029719831",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
-    "contrelaguerre": "7713713357718637857",
+    "contrelaguerre": "7714280699586415905",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7714065222264245526",
     "actuenbref.tv": "7714004438779759905",
@@ -128,7 +128,7 @@
     "alerte.min": "7712896460756503841",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7714252341376994593",
+    "remi4max": "7713995890926685473",
     "actud5": "7714248234004204833",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -203,58 +203,6 @@
     "nextenews": "7714026015806278945"
   },
   "pending": [
-    {
-      "handle": "zopinfo",
-      "video_id": "7714202843414154529",
-      "url": "https://www.tiktok.com/@zopinfo/video/7714202843414154529",
-      "detected_at": "2026-12-01T05:27:17+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 2152,
-        "likes": 43,
-        "comments": 0,
-        "shares": 29
-      }
-    },
-    {
-      "handle": "actupasnet",
-      "video_id": "7714202194605657377",
-      "url": "https://www.tiktok.com/@actupasnet/video/7714202194605657377",
-      "detected_at": "2026-12-01T05:24:47+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 556,
-        "likes": 60,
-        "comments": 0,
-        "shares": 1
-      }
-    },
     {
       "handle": "rembobine.film",
       "video_id": "7714204997243768097",
@@ -523,7 +471,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 204,
-        "likes": 13,
-        "comments": 1,
-        "shares": 3
+        "views": 5576,
+        "likes": 134,
+        "comments": 5,
+        "shares": 120
       }
     },
     {
@@ -546,6 +494,32 @@
       "video_id": "7714259834459196711",
       "url": "https://www.tiktok.com/@laffaire_france/video/7714259834459196711",
       "detected_at": "2026-12-01T09:08:12+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 341,
+        "likes": 14,
+        "comments": 1,
+        "shares": 4
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7714278907578518823",
+      "url": "https://www.tiktok.com/@zopinfo/video/7714278907578518823",
+      "detected_at": "2026-12-01T10:22:12+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -561,10 +535,36 @@
         }
       ],
       "last_stats": {
-        "views": 90,
-        "likes": 7,
-        "comments": 1,
-        "shares": 2
+        "views": 111,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "contrelaguerre",
+      "video_id": "7714280699586415905",
+      "url": "https://www.tiktok.com/@contrelaguerre/video/7714280699586415905",
+      "detected_at": "2026-12-01T10:29:09+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1,
+        "likes": 1,
+        "comments": 0,
+        "shares": 7
       }
     }
   ]
