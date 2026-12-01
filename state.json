@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7714039592499825953",
+    "zopinfo": "7714202843414154529",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7714030217286782241",
     "actuchrono60": "7713356514118929697",
@@ -178,7 +178,7 @@
     "actu24h00": "7712899185158212897",
     "linfo24h00": "7709465861785947425",
     "flashinfosoff": "7714065287703792935",
-    "actupasnet": "7714159293368405281",
+    "actupasnet": "7714202194605657377",
     "actualiflash": "7712499623952239911",
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7714053381031087399",
@@ -203,32 +203,6 @@
     "nextenews": "7714026015806278945"
   },
   "pending": [
-    {
-      "handle": "france24actu",
-      "video_id": "7714126276532948263",
-      "url": "https://www.tiktok.com/@france24actu/video/7714126276532948263",
-      "detected_at": "2026-12-01T00:30:01+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1129,
-        "likes": 43,
-        "comments": 7,
-        "shares": 3
-      }
-    },
     {
       "handle": "actupasnet",
       "video_id": "7714159293368405281",
@@ -277,6 +251,58 @@
       "last_stats": {
         "views": 2,
         "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7714202843414154529",
+      "url": "https://www.tiktok.com/@zopinfo/video/7714202843414154529",
+      "detected_at": "2026-12-01T05:27:17+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 18,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actupasnet",
+      "video_id": "7714202194605657377",
+      "url": "https://www.tiktok.com/@actupasnet/video/7714202194605657377",
+      "detected_at": "2026-12-01T05:24:47+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 55,
+        "likes": 8,
         "comments": 0,
         "shares": 0
       }
