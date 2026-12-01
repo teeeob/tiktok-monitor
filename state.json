@@ -165,7 +165,7 @@
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
-    "flashactufr1": "7713425809741974806",
+    "flashactufr1": "7714170487730965782",
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
     "parallaxeactu": "7714072366774488353",
@@ -203,32 +203,6 @@
     "nextenews": "7714026015806278945"
   },
   "pending": [
-    {
-      "handle": "france.horizon",
-      "video_id": "7714118096872688929",
-      "url": "https://www.tiktok.com/@france.horizon/video/7714118096872688929",
-      "detected_at": "2026-11-30T23:58:17+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1603,
-        "likes": 67,
-        "comments": 0,
-        "shares": 29
-      }
-    },
     {
       "handle": "france24actu",
       "video_id": "7714126276532948263",
@@ -277,6 +251,32 @@
       "last_stats": {
         "views": 186,
         "likes": 8,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "flashactufr1",
+      "video_id": "7714170487730965782",
+      "url": "https://www.tiktok.com/@flashactufr1/video/7714170487730965782",
+      "detected_at": "2026-12-01T05:00:00+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 2,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
