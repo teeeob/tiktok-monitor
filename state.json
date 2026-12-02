@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7714571127049309479",
+    "zopinfo": "7714604720295398689",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7714356438415527201",
     "actuchrono60": "7714518192948874529",
@@ -183,9 +183,9 @@
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7714418422037204263",
     "lefil.info": "7708471861562117398",
-    "efraim.actu": "7713954497327942945",
+    "efraim.actu": "7714605301646871841",
     "tiktok.actu.tv": "7714389380751691041",
-    "actualitedecryptee": "7714450788805905703",
+    "actualitedecryptee": "7714604962260454689",
     "leradar_actu": "7709485623421209888",
     "l_information": "7713305143659220263",
     "actudirectt": "7714402530784005409",
@@ -289,7 +289,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 91,
-        "likes": 4,
+        "views": 172,
+        "likes": 12,
         "comments": 0,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -382,6 +382,84 @@
         "views": 78,
         "likes": 4,
         "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7714604720295398689",
+      "url": "https://www.tiktok.com/@zopinfo/video/7714604720295398689",
+      "detected_at": "2026-12-02T07:26:32+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 27,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualitedecryptee",
+      "video_id": "7714604962260454689",
+      "url": "https://www.tiktok.com/@actualitedecryptee/video/7714604962260454689",
+      "detected_at": "2026-12-02T07:27:25+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 10,
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "efraim.actu",
+      "video_id": "7714605301646871841",
+      "url": "https://www.tiktok.com/@efraim.actu/video/7714605301646871841",
+      "detected_at": "2026-12-02T07:28:49+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 4,
+        "likes": 1,
+        "comments": 0,
         "shares": 0
       }
     }
