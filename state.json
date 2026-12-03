@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7714777351497846055",
+    "zopinfo": "7714940289747635489",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7714781895371836711",
     "actuchrono60": "7714518192948874529",
@@ -205,32 +205,6 @@
   "pending": [
     {
       "handle": "actupasnet",
-      "video_id": "7714869293627854113",
-      "url": "https://www.tiktok.com/@actupasnet/video/7714869293627854113",
-      "detected_at": "2026-12-03T00:33:36+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 264,
-        "likes": 6,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
-      "handle": "actupasnet",
       "video_id": "7714879553344146727",
       "url": "https://www.tiktok.com/@actupasnet/video/7714879553344146727",
       "detected_at": "2026-12-03T01:13:08+00:00",
@@ -263,6 +237,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 223,
+        "likes": 21,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7714940289747635489",
+      "url": "https://www.tiktok.com/@zopinfo/video/7714940289747635489",
+      "detected_at": "2026-12-03T05:09:16+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -275,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 101,
-        "likes": 6,
+        "views": 108,
+        "likes": 5,
         "comments": 0,
         "shares": 0
       }
