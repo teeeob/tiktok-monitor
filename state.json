@@ -31,7 +31,7 @@
     "mediaflix": "7712462391480503585",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
-    "actu_minute_info": "7714716554847374625",
+    "actu_minute_info": "7715078386367892775",
     "actufranceplus": "7675734936652975393",
     "actu_tv": "7627243916009409794",
     "neuf.officiel": "7706565907652300064",
@@ -44,7 +44,7 @@
     "509stories": "7711543395306573089",
     "contrelaguerre": "7714350505106918695",
     "actubrute_fr": "7697625816531766561",
-    "actuone.tv1": "7714808445253291286",
+    "actuone.tv1": "7715078608787655958",
     "actuenbref.tv": "7714004438779759905",
     "actuexpressfr0": "7696897356272258337",
     "langlecurieux": "7714840250656328982",
@@ -183,7 +183,7 @@
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7714785494449622311",
     "lefil.info": "7708471861562117398",
-    "efraim.actu": "7714987207467093287",
+    "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7715064178175773991",
     "actualitedecryptee": "7714976175096974625",
     "leradar_actu": "7709485623421209888",
@@ -319,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 231,
-        "likes": 20,
+        "views": 302,
+        "likes": 22,
         "comments": 0,
-        "shares": 2
+        "shares": 3
       }
     },
     {
@@ -523,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 519,
-        "likes": 23,
-        "comments": 6,
-        "shares": 1
+        "views": 9899,
+        "likes": 216,
+        "comments": 37,
+        "shares": 43
       }
     },
     {
@@ -549,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 207,
-        "likes": 9,
+        "views": 358,
+        "likes": 13,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -575,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 48,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
+        "views": 384,
+        "likes": 18,
+        "comments": 1,
+        "shares": 1
       }
     },
     {
@@ -616,6 +616,84 @@
         "views": 68,
         "likes": 10,
         "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actu_minute_info",
+      "video_id": "7715078386367892775",
+      "url": "https://www.tiktok.com/@actu_minute_info/video/7715078386367892775",
+      "detected_at": "2026-12-03T14:04:31+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 311,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actuone.tv1",
+      "video_id": "7715078608787655958",
+      "url": "https://www.tiktok.com/@actuone.tv1/video/7715078608787655958",
+      "detected_at": "2026-12-03T14:06:21+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 137,
+        "likes": 5,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "efraim.actu",
+      "video_id": "7715083394132102439",
+      "url": "https://www.tiktok.com/@efraim.actu/video/7715083394132102439",
+      "detected_at": "2026-12-03T14:23:57+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 25,
+        "likes": 4,
+        "comments": 1,
         "shares": 0
       }
     }
