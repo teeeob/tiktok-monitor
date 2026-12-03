@@ -178,7 +178,7 @@
     "actu24h00": "7714290207893343527",
     "linfo24h00": "7709465861785947425",
     "flashinfosoff": "7714754165037075745",
-    "actupasnet": "7714879553344146727",
+    "actupasnet": "7714931270064655649",
     "actualiflash": "7714725161005550881",
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7714785494449622311",
@@ -203,32 +203,6 @@
     "nextenews": "7714807831517465889"
   },
   "pending": [
-    {
-      "handle": "franceecho",
-      "video_id": "7714859384446160161",
-      "url": "https://www.tiktok.com/@franceecho/video/7714859384446160161",
-      "detected_at": "2026-12-02T23:54:50+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 204,
-        "likes": 17,
-        "comments": 3,
-        "shares": 0
-      }
-    },
     {
       "handle": "actupasnet",
       "video_id": "7714869293627854113",
@@ -277,6 +251,32 @@
       "last_stats": {
         "views": 166,
         "likes": 7,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actupasnet",
+      "video_id": "7714931270064655649",
+      "url": "https://www.tiktok.com/@actupasnet/video/7714931270064655649",
+      "detected_at": "2026-12-03T04:34:20+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 101,
+        "likes": 6,
         "comments": 0,
         "shares": 0
       }
