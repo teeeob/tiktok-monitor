@@ -178,7 +178,7 @@
     "actu24h00": "7714290207893343527",
     "linfo24h00": "7709465861785947425",
     "flashinfosoff": "7714754165037075745",
-    "actupasnet": "7714722710240103719",
+    "actupasnet": "7714869293627854113",
     "actualiflash": "7714725161005550881",
     "actufrance70": "7712923967400496423",
     "faisdivers.fr": "7714785494449622311",
@@ -203,58 +203,6 @@
     "nextenews": "7714807831517465889"
   },
   "pending": [
-    {
-      "handle": "lejournal.actu2",
-      "video_id": "7714785637664148758",
-      "url": "https://www.tiktok.com/@lejournal.actu2/video/7714785637664148758",
-      "detected_at": "2026-12-02T19:09:59+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 852,
-        "likes": 27,
-        "comments": 1,
-        "shares": 1
-      }
-    },
-    {
-      "handle": "faisdivers.fr",
-      "video_id": "7714785494449622311",
-      "url": "https://www.tiktok.com/@faisdivers.fr/video/7714785494449622311",
-      "detected_at": "2026-12-02T19:07:56+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 425,
-        "likes": 4,
-        "comments": 3,
-        "shares": 1
-      }
-    },
     {
       "handle": "france24infos",
       "video_id": "7714793028275146017",
@@ -501,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,8 +457,8 @@
         }
       ],
       "last_stats": {
-        "views": 120,
-        "likes": 4,
+        "views": 246,
+        "likes": 9,
         "comments": 1,
         "shares": 0
       }
@@ -527,7 +475,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -535,8 +483,8 @@
         }
       ],
       "last_stats": {
-        "views": 543,
-        "likes": 39,
+        "views": 735,
+        "likes": 46,
         "comments": 1,
         "shares": 0
       }
@@ -553,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -579,7 +527,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -587,8 +535,8 @@
         }
       ],
       "last_stats": {
-        "views": 227,
-        "likes": 8,
+        "views": 368,
+        "likes": 10,
         "comments": 3,
         "shares": 2
       }
@@ -605,7 +553,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -613,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 2139,
-        "likes": 43,
-        "comments": 6,
-        "shares": 9
+        "views": 6928,
+        "likes": 196,
+        "comments": 37,
+        "shares": 79
       }
     },
     {
@@ -902,6 +850,32 @@
         "views": 36,
         "likes": 0,
         "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actupasnet",
+      "video_id": "7714869293627854113",
+      "url": "https://www.tiktok.com/@actupasnet/video/7714869293627854113",
+      "detected_at": "2026-12-03T00:33:36+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
         "shares": 0
       }
     }
