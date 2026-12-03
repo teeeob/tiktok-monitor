@@ -50,7 +50,7 @@
     "langlecurieux": "7714840250656328982",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7715039895764487463",
+    "journalfrancetv": "7715052453804248359",
     "ora_418": "7708413510144871712",
     "actufrance36": "7714808302516882721",
     "france24infos": "7714793028275146017",
@@ -78,7 +78,7 @@
     "infofrance_fr": "7690323229948366102",
     "actudivers.fr": "7714819280725888289",
     "to.suissra": "7654575792071953696",
-    "essiide": "7714972847143226663",
+    "essiide": "7715049712641920295",
     "univers_doc": "7714743461966138663",
     "infos.tv05": "7713885311398448417",
     "actufrance98": "7680998138773130528",
@@ -203,58 +203,6 @@
     "nextenews": "7714807831517465889"
   },
   "pending": [
-    {
-      "handle": "actualitedecryptee",
-      "video_id": "7714976175096974625",
-      "url": "https://www.tiktok.com/@actualitedecryptee/video/7714976175096974625",
-      "detected_at": "2026-12-03T07:27:57+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 115,
-        "likes": 2,
-        "comments": 1,
-        "shares": 0
-      }
-    },
-    {
-      "handle": "essiide",
-      "video_id": "7714972847143226663",
-      "url": "https://www.tiktok.com/@essiide/video/7714972847143226663",
-      "detected_at": "2026-12-03T07:15:01+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1569,
-        "likes": 32,
-        "comments": 1,
-        "shares": 22
-      }
-    },
     {
       "handle": "hgdjvnfei18",
       "video_id": "7714984541756247335",
@@ -575,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,8 +535,8 @@
         }
       ],
       "last_stats": {
-        "views": 178,
-        "likes": 18,
+        "views": 231,
+        "likes": 20,
         "comments": 0,
         "shares": 2
       }
@@ -601,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 462,
-        "likes": 21,
-        "comments": 2,
-        "shares": 4
+        "views": 916,
+        "likes": 34,
+        "comments": 4,
+        "shares": 6
       }
     },
     {
@@ -642,6 +590,58 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7715052453804248359",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7715052453804248359",
+      "detected_at": "2026-12-03T12:23:55+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 105,
+        "likes": 13,
+        "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "essiide",
+      "video_id": "7715049712641920295",
+      "url": "https://www.tiktok.com/@essiide/video/7715049712641920295",
+      "detected_at": "2026-12-03T12:13:15+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 135,
+        "likes": 16,
+        "comments": 3,
         "shares": 0
       }
     }
