@@ -161,14 +161,14 @@
     "hgdjvnfei18": "7715417514674556199",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
-    "laffaire_france": "7715370143521525025",
+    "laffaire_france": "7715467887464500513",
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
     "flashactufr1": "7715303798742256918",
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
-    "parallaxeactu": "7715218194834672935",
+    "parallaxeactu": "7715469307886538017",
     "franceinfo43": "7715102562495614230",
     "lejournaldefrance": "7715395514149145889",
     "france.horizon": "7715181382833671457",
@@ -203,32 +203,6 @@
     "nextenews": "7715379074067107105"
   },
   "pending": [
-    {
-      "handle": "actufrance36",
-      "video_id": "7715391859618483495",
-      "url": "https://www.tiktok.com/@actufrance36/video/7715391859618483495",
-      "detected_at": "2026-12-04T10:20:57+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 552,
-        "likes": 14,
-        "comments": 1,
-        "shares": 16
-      }
-    },
     {
       "handle": "info20fr",
       "video_id": "7715399267124481319",
@@ -449,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 3972,
-        "likes": 63,
-        "comments": 4,
-        "shares": 13
+        "views": 14598,
+        "likes": 229,
+        "comments": 21,
+        "shares": 119
       }
     },
     {
@@ -475,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 274,
-        "likes": 4,
-        "comments": 0,
-        "shares": 2
+        "views": 552,
+        "likes": 12,
+        "comments": 1,
+        "shares": 9
       }
     },
     {
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 126,
+        "likes": 2,
         "comments": 0,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -627,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,9 +613,9 @@
         }
       ],
       "last_stats": {
-        "views": 110,
-        "likes": 4,
-        "comments": 0,
+        "views": 534,
+        "likes": 18,
+        "comments": 3,
         "shares": 0
       }
     },
@@ -653,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +639,10 @@
         }
       ],
       "last_stats": {
-        "views": 1054,
-        "likes": 39,
-        "comments": 2,
-        "shares": 3
+        "views": 46501,
+        "likes": 900,
+        "comments": 64,
+        "shares": 355
       }
     },
     {
@@ -747,6 +721,58 @@
         "likes": 9,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "laffaire_france",
+      "video_id": "7715467887464500513",
+      "url": "https://www.tiktok.com/@laffaire_france/video/7715467887464500513",
+      "detected_at": "2026-12-04T15:15:59+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 72,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "parallaxeactu",
+      "video_id": "7715469307886538017",
+      "url": "https://www.tiktok.com/@parallaxeactu/video/7715469307886538017",
+      "detected_at": "2026-12-04T15:21:31+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 77,
+        "likes": 7,
+        "comments": 0,
+        "shares": 2
       }
     }
   ]
