@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "francemonde1",
-      "video_id": "7715208381144780071",
-      "url": "https://www.tiktok.com/@francemonde1/video/7715208381144780071",
-      "detected_at": "2026-12-03T22:28:59+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 269,
-        "likes": 12,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
       "handle": "langlecurieux",
       "video_id": "7715214598009376022",
       "url": "https://www.tiktok.com/@langlecurieux/video/7715214598009376022",
@@ -315,7 +289,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 6,
-        "likes": 0,
+        "views": 99,
+        "likes": 1,
         "comments": 0,
         "shares": 1
       }
