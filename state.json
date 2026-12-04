@@ -128,7 +128,7 @@
     "alerte.min": "7715030303080795425",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7715022038091549985",
+    "remi4max": "7715335776875171105",
     "actud5": "7715093792633802023",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -267,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -275,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 237,
-        "likes": 0,
+        "views": 423,
+        "likes": 3,
         "comments": 0,
         "shares": 0
       }
@@ -383,6 +383,32 @@
         "likes": 659,
         "comments": 63,
         "shares": 164
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7715335776875171105",
+      "url": "https://www.tiktok.com/@remi4max/video/7715335776875171105",
+      "detected_at": "2026-12-04T06:43:21+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 124,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
