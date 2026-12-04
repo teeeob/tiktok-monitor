@@ -50,7 +50,7 @@
     "langlecurieux": "7715214598009376022",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7715096658480041255",
+    "journalfrancetv": "7715358188173823271",
     "ora_418": "7708413510144871712",
     "actufrance36": "7715106589799173415",
     "france24infos": "7715164092180286759",
@@ -60,7 +60,7 @@
     "trasssh.tv": "7698812174025690401",
     "kosactcbndb": "7700620681087634721",
     "askyp.fr": "7651886903687531809",
-    "actualfrancetv": "7714993670126144801",
+    "actualfrancetv": "7715361941866286369",
     "actu913": "7693464169907080480",
     "franceendirect1": "7700287140776676641",
     "h.o.b15": "7715107510612479265",
@@ -175,7 +175,7 @@
     "france24actu": "7715152877307645223",
     "francemonde1": "7715208381144780071",
     "decouverteschoc": "7683917464182344992",
-    "actu24h00": "7714290207893343527",
+    "actu24h00": "7715357531568229665",
     "linfo24h00": "7709465861785947425",
     "flashinfosoff": "7715152609249627425",
     "actupasnet": "7715269833138523431",
@@ -293,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 1354,
-        "likes": 20,
-        "comments": 3,
-        "shares": 15
+        "views": 8788,
+        "likes": 182,
+        "comments": 8,
+        "shares": 249
       }
     },
     {
@@ -409,6 +409,84 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7715358188173823271",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7715358188173823271",
+      "detected_at": "2026-12-04T08:10:18+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 329,
+        "likes": 10,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualfrancetv",
+      "video_id": "7715361941866286369",
+      "url": "https://www.tiktok.com/@actualfrancetv/video/7715361941866286369",
+      "detected_at": "2026-12-04T08:24:53+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actu24h00",
+      "video_id": "7715357531568229665",
+      "url": "https://www.tiktok.com/@actu24h00/video/7715357531568229665",
+      "detected_at": "2026-12-04T08:07:47+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 453,
+        "likes": 29,
+        "comments": 0,
+        "shares": 2
       }
     }
   ]
