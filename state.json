@@ -20,10 +20,10 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7715174981818223905",
+    "zopinfo": "7715316574932045095",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7715055874947026209",
-    "actuchrono60": "7715295149785353505",
+    "actuchrono60": "7715309808080964897",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
     "askyp.france": "7706770843677773088",
@@ -215,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -223,8 +223,8 @@
         }
       ],
       "last_stats": {
-        "views": 99,
-        "likes": 1,
+        "views": 219,
+        "likes": 14,
         "comments": 0,
         "shares": 1
       }
@@ -289,7 +289,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 1960,
-        "likes": 47,
-        "comments": 3,
-        "shares": 0
+        "views": 20400,
+        "likes": 712,
+        "comments": 15,
+        "shares": 39
       }
     },
     {
@@ -331,6 +331,58 @@
         "likes": 11,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7715316574932045095",
+      "url": "https://www.tiktok.com/@zopinfo/video/7715316574932045095",
+      "detected_at": "2026-12-04T05:29:21+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actuchrono60",
+      "video_id": "7715309808080964897",
+      "url": "https://www.tiktok.com/@actuchrono60/video/7715309808080964897",
+      "detected_at": "2026-12-04T05:02:52+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1714,
+        "likes": 50,
+        "comments": 8,
+        "shares": 8
       }
     }
   ]
