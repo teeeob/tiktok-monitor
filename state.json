@@ -52,7 +52,7 @@
     "franais3097": "7629779767809674518",
     "journalfrancetv": "7715720303397145895",
     "ora_418": "7708413510144871712",
-    "actufrance36": "7715523639155625255",
+    "actufrance36": "7715728713597373729",
     "france24infos": "7715483804747500833",
     "actusmad": "7712395707147095329",
     "monde_actu2": "7697785423317323040",
@@ -128,7 +128,7 @@
     "alerte.min": "7715495256262741287",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7715532954868419873",
+    "remi4max": "7715729280587615527",
     "actud5": "7715724224006081831",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -367,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 480,
-        "likes": 12,
-        "comments": 0,
-        "shares": 0
+        "views": 4421,
+        "likes": 57,
+        "comments": 5,
+        "shares": 1
       }
     },
     {
@@ -511,6 +511,58 @@
       "last_stats": {
         "views": 9,
         "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actufrance36",
+      "video_id": "7715728713597373729",
+      "url": "https://www.tiktok.com/@actufrance36/video/7715728713597373729",
+      "detected_at": "2026-12-05T08:08:11+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 79,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7715729280587615527",
+      "url": "https://www.tiktok.com/@remi4max/video/7715729280587615527",
+      "detected_at": "2026-12-05T08:10:23+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 206,
+        "likes": 16,
         "comments": 0,
         "shares": 0
       }
