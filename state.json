@@ -191,7 +191,7 @@
     "actudirectt": "7714402530784005409",
     "info.decodeur": "7715510086117936423",
     "brokeconomie": "7712079487835524374",
-    "noxium.fr": "7715709097454079271",
+    "noxium.fr": "7715966199854599457",
     "flashinfo49": "7715862078778576167",
     "misterclean09": "7712156353057328423",
     "storynewsfm": "7710951151411186976",
@@ -449,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -653,7 +653,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +665,10 @@
         }
       ],
       "last_stats": {
-        "views": 86,
-        "likes": 2,
+        "views": 192,
+        "likes": 7,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -693,6 +693,32 @@
       "last_stats": {
         "views": 72,
         "likes": 4,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "noxium.fr",
+      "video_id": "7715966199854599457",
+      "url": "https://www.tiktok.com/@noxium.fr/video/7715966199854599457",
+      "detected_at": "2026-12-05T23:29:43+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 30,
+        "likes": 3,
         "comments": 0,
         "shares": 0
       }
