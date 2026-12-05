@@ -42,7 +42,7 @@
     "lejournal.actu2": "7715477443670330646",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
-    "contrelaguerre": "7715559805875784993",
+    "contrelaguerre": "7715758584528637217",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7715538413348326678",
     "actuenbref.tv": "7715499878285085985",
@@ -100,7 +100,7 @@
     "la.france.avenir2026": "7635227515635731734",
     "laminuteactu.tv": "7643465349840538912",
     "oeil_global_news": "7708096059641318689",
-    "unmomentactu": "7715383076334865703",
+    "unmomentactu": "7715764469560790305",
     "franceecho": "7715566461384707361",
     "franceavifactu": "7655787451516079392",
     "adrenatv.france": "7634530119930973442",
@@ -192,7 +192,7 @@
     "info.decodeur": "7715510086117936423",
     "brokeconomie": "7712079487835524374",
     "noxium.fr": "7715709097454079271",
-    "flashinfo49": "7715492950045822247",
+    "flashinfo49": "7715760243099061543",
     "misterclean09": "7712156353057328423",
     "storynewsfm": "7710951151411186976",
     "franceflash4": "7715555201800817959",
@@ -293,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 4421,
-        "likes": 57,
-        "comments": 5,
-        "shares": 1
+        "views": 16047,
+        "likes": 135,
+        "comments": 29,
+        "shares": 12
       }
     },
     {
@@ -653,7 +653,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +665,10 @@
         }
       ],
       "last_stats": {
-        "views": 13,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 2514,
+        "likes": 22,
+        "comments": 11,
+        "shares": 15
       }
     },
     {
@@ -695,6 +695,84 @@
         "likes": 4,
         "comments": 0,
         "shares": 7
+      }
+    },
+    {
+      "handle": "contrelaguerre",
+      "video_id": "7715758584528637217",
+      "url": "https://www.tiktok.com/@contrelaguerre/video/7715758584528637217",
+      "detected_at": "2026-12-05T10:04:10+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 343,
+        "likes": 11,
+        "comments": 4,
+        "shares": 7
+      }
+    },
+    {
+      "handle": "unmomentactu",
+      "video_id": "7715764469560790305",
+      "url": "https://www.tiktok.com/@unmomentactu/video/7715764469560790305",
+      "detected_at": "2026-12-05T10:26:53+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 67,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "flashinfo49",
+      "video_id": "7715760243099061543",
+      "url": "https://www.tiktok.com/@flashinfo49/video/7715760243099061543",
+      "detected_at": "2026-12-05T10:10:29+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 161,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
