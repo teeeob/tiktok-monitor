@@ -76,7 +76,7 @@
     "france.actu02": "7715713469814754599",
     "actu.choc1": "7673018569768062240",
     "infofrance_fr": "7690323229948366102",
-    "actudivers.fr": "7715571576426515751",
+    "actudivers.fr": "7715894823282150689",
     "to.suissra": "7654575792071953696",
     "essiide": "7715789855896145185",
     "univers_doc": "7715836595248696609",
@@ -157,7 +157,7 @@
     "logikinfo": "7696790052050881814",
     "faits.divers.fr5": "7715861318250532135",
     "qur__6yy": "7705353751208430881",
-    "info.direct44": "7715802452011781409",
+    "info.direct44": "7715893879358197031",
     "hgdjvnfei18": "7715479418575047969",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
@@ -172,7 +172,7 @@
     "franceinfo43": "7715539086727056662",
     "lejournaldefrance": "7715395514149145889",
     "france.horizon": "7715519038343990561",
-    "france24actu": "7715493362404478247",
+    "france24actu": "7715892872574242087",
     "francemonde1": "7715545408595823911",
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7715773207269182759",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "lejournal_fr",
-      "video_id": "7715814627870838055",
-      "url": "https://www.tiktok.com/@lejournal_fr/video/7715814627870838055",
-      "detected_at": "2026-12-05T13:41:32+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1541,
-        "likes": 36,
-        "comments": 0,
-        "shares": 1
-      }
-    },
-    {
       "handle": "journalfrancetv",
       "video_id": "7715822160161377575",
       "url": "https://www.tiktok.com/@journalfrancetv/video/7715822160161377575",
@@ -253,32 +227,6 @@
         "likes": 522,
         "comments": 11,
         "shares": 216
-      }
-    },
-    {
-      "handle": "actualfrancetv",
-      "video_id": "7715820337061023015",
-      "url": "https://www.tiktok.com/@actualfrancetv/video/7715820337061023015",
-      "detected_at": "2026-12-05T14:03:41+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 539,
-        "likes": 23,
-        "comments": 0,
-        "shares": 4
       }
     },
     {
@@ -449,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -475,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 907,
-        "likes": 16,
-        "comments": 2,
-        "shares": 3
+        "views": 16140,
+        "likes": 209,
+        "comments": 7,
+        "shares": 180
       }
     },
     {
@@ -835,7 +783,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -847,10 +795,10 @@
         }
       ],
       "last_stats": {
-        "views": 38,
-        "likes": 4,
+        "views": 14797,
+        "likes": 102,
         "comments": 0,
-        "shares": 0
+        "shares": 62
       }
     },
     {
@@ -858,6 +806,32 @@
       "video_id": "7715878411985636647",
       "url": "https://www.tiktok.com/@faisdivers.fr/video/7715878411985636647",
       "detected_at": "2026-12-05T17:49:02+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 273,
+        "likes": 10,
+        "comments": 4,
+        "shares": 2
+      }
+    },
+    {
+      "handle": "actudivers.fr",
+      "video_id": "7715894823282150689",
+      "url": "https://www.tiktok.com/@actudivers.fr/video/7715894823282150689",
+      "detected_at": "2026-12-05T18:52:43+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -873,10 +847,62 @@
         }
       ],
       "last_stats": {
-        "views": 172,
-        "likes": 9,
+        "views": 66,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "info.direct44",
+      "video_id": "7715893879358197031",
+      "url": "https://www.tiktok.com/@info.direct44/video/7715893879358197031",
+      "detected_at": "2026-12-05T18:49:03+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1096,
+        "likes": 15,
         "comments": 2,
-        "shares": 1
+        "shares": 10
+      }
+    },
+    {
+      "handle": "france24actu",
+      "video_id": "7715892872574242087",
+      "url": "https://www.tiktok.com/@france24actu/video/7715892872574242087",
+      "detected_at": "2026-12-05T18:45:08+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 259,
+        "likes": 8,
+        "comments": 0,
+        "shares": 2
       }
     }
   ]
