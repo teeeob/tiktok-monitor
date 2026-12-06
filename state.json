@@ -100,7 +100,7 @@
     "la.france.avenir2026": "7635227515635731734",
     "laminuteactu.tv": "7643465349840538912",
     "oeil_global_news": "7708096059641318689",
-    "unmomentactu": "7715764469560790305",
+    "unmomentactu": "7716176617311194407",
     "franceecho": "7715566461384707361",
     "franceavifactu": "7655787451516079392",
     "adrenatv.france": "7634530119930973442",
@@ -184,7 +184,7 @@
     "faisdivers.fr": "7715878411985636647",
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
-    "tiktok.actu.tv": "7716141924675046695",
+    "tiktok.actu.tv": "7716175236546284839",
     "actualitedecryptee": "7716157208228138279",
     "leradar_actu": "7709485623421209888",
     "l_information": "7716163937800047911",
@@ -203,32 +203,6 @@
     "nextenews": "7715741255778454823"
   },
   "pending": [
-    {
-      "handle": "neratepaslinfo",
-      "video_id": "7716099925846576423",
-      "url": "https://www.tiktok.com/@neratepaslinfo/video/7716099925846576423",
-      "detected_at": "2026-12-06T08:08:41+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 202,
-        "likes": 12,
-        "comments": 3,
-        "shares": 5
-      }
-    },
     {
       "handle": "remi4max",
       "video_id": "7716105295700790561",
@@ -371,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 3318,
-        "likes": 71,
-        "comments": 7,
-        "shares": 40
+        "views": 10836,
+        "likes": 280,
+        "comments": 10,
+        "shares": 197
       }
     },
     {
@@ -653,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,9 +639,9 @@
         }
       ],
       "last_stats": {
-        "views": 22,
-        "likes": 1,
-        "comments": 0,
+        "views": 107,
+        "likes": 3,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -705,7 +679,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -717,8 +691,8 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 179,
+        "likes": 5,
         "comments": 0,
         "shares": 0
       }
@@ -806,6 +780,58 @@
       "video_id": "7716171540206767399",
       "url": "https://www.tiktok.com/@france.actu02/video/7716171540206767399",
       "detected_at": "2026-12-06T12:46:31+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "tiktok.actu.tv",
+      "video_id": "7716175236546284839",
+      "url": "https://www.tiktok.com/@tiktok.actu.tv/video/7716175236546284839",
+      "detected_at": "2026-12-06T13:00:52+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 33,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "unmomentactu",
+      "video_id": "7716176617311194407",
+      "url": "https://www.tiktok.com/@unmomentactu/video/7716176617311194407",
+      "detected_at": "2026-12-06T13:06:13+00:00",
       "checks": [
         {
           "offset_h": 1,
