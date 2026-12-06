@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "noxium.fr",
-      "video_id": "7715966199854599457",
-      "url": "https://www.tiktok.com/@noxium.fr/video/7715966199854599457",
-      "detected_at": "2026-12-05T23:29:43+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 520,
-        "likes": 10,
-        "comments": 0,
-        "shares": 1
-      }
-    },
-    {
       "handle": "remi4max",
       "video_id": "7715968004726590759",
       "url": "https://www.tiktok.com/@remi4max/video/7715968004726590759",
@@ -289,7 +263,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 49,
-        "likes": 1,
+        "views": 236,
+        "likes": 4,
         "comments": 0,
         "shares": 0
       }
