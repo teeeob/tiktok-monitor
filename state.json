@@ -22,7 +22,7 @@
     "journalsudouest": "7700658436958178592",
     "zopinfo": "7716152104091421991",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7716166916011871527",
+    "actualitetiktok61": "7716200506942672161",
     "actuchrono60": "7716028445976743201",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -39,7 +39,7 @@
     "dbrif.off": "7693806010854673696",
     "actualiradar": "7664606975195450657",
     "latiktokinfo": "7664191749606133025",
-    "lejournal.actu2": "7715477443670330646",
+    "lejournal.actu2": "7716205335068871958",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
     "contrelaguerre": "7715758584528637217",
@@ -161,7 +161,7 @@
     "hgdjvnfei18": "7715479418575047969",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
-    "laffaire_france": "7716149165302025505",
+    "laffaire_france": "7716205885705456935",
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
@@ -203,58 +203,6 @@
     "nextenews": "7715741255778454823"
   },
   "pending": [
-    {
-      "handle": "kat_info",
-      "video_id": "7716123535042809121",
-      "url": "https://www.tiktok.com/@kat_info/video/7716123535042809121",
-      "detected_at": "2026-12-06T09:40:15+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 31180,
-        "likes": 377,
-        "comments": 51,
-        "shares": 451
-      }
-    },
-    {
-      "handle": "actufrance_14",
-      "video_id": "7716127875857960225",
-      "url": "https://www.tiktok.com/@actufrance_14/video/7716127875857960225",
-      "detected_at": "2026-12-06T09:57:07+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 10836,
-        "likes": 280,
-        "comments": 10,
-        "shares": 197
-      }
-    },
     {
       "handle": "faits.divers.fr5",
       "video_id": "7716131511019244833",
@@ -527,7 +475,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -535,8 +483,8 @@
         }
       ],
       "last_stats": {
-        "views": 107,
-        "likes": 3,
+        "views": 253,
+        "likes": 5,
         "comments": 1,
         "shares": 0
       }
@@ -553,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -561,8 +509,8 @@
         }
       ],
       "last_stats": {
-        "views": 179,
-        "likes": 5,
+        "views": 236,
+        "likes": 9,
         "comments": 0,
         "shares": 0
       }
@@ -875,6 +823,84 @@
       "last_stats": {
         "views": 198,
         "likes": 10,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7716200506942672161",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7716200506942672161",
+      "detected_at": "2026-12-06T14:38:55+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 95,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "lejournal.actu2",
+      "video_id": "7716205335068871958",
+      "url": "https://www.tiktok.com/@lejournal.actu2/video/7716205335068871958",
+      "detected_at": "2026-12-06T14:58:34+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 10,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "laffaire_france",
+      "video_id": "7716205885705456935",
+      "url": "https://www.tiktok.com/@laffaire_france/video/7716205885705456935",
+      "detected_at": "2026-12-06T14:59:46+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 10,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
