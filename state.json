@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7716448097538198817",
+    "zopinfo": "7716486142043999521",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7716243158358576423",
     "actuchrono60": "7716278673980132647",
@@ -84,7 +84,7 @@
     "actufrance98": "7680998138773130528",
     "lesignal.fr": "7672033344347016481",
     "actunews_tv": "7653174359816686880",
-    "actufrance_14": "7716127875857960225",
+    "actufrance_14": "7716488685419646241",
     "actualitgeo": "7626086707489787158",
     "buzzalerte": "7716275464926530849",
     "alarmeinfos": "7660874459221478688",
@@ -129,7 +129,7 @@
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
     "remi4max": "7716344149133249825",
-    "actud5": "7716212089018125607",
+    "actud5": "7716485639214091553",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
     "actuexpress01": "7695748417334578465",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actupasnet",
-      "video_id": "7716408468290211105",
-      "url": "https://www.tiktok.com/@actupasnet/video/7716408468290211105",
-      "detected_at": "2026-12-07T04:06:43+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 403,
-        "likes": 27,
-        "comments": 1,
-        "shares": 0
-      }
-    },
-    {
       "handle": "flashactufr1",
       "video_id": "7716365052894285079",
       "url": "https://www.tiktok.com/@flashactufr1/video/7716365052894285079",
@@ -293,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,9 +275,9 @@
         }
       ],
       "last_stats": {
-        "views": 396,
-        "likes": 13,
-        "comments": 2,
+        "views": 651,
+        "likes": 15,
+        "comments": 3,
         "shares": 21
       }
     },
@@ -367,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 37,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
+        "views": 473,
+        "likes": 21,
+        "comments": 1,
+        "shares": 2
       }
     },
     {
@@ -393,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -405,8 +379,8 @@
         }
       ],
       "last_stats": {
-        "views": 145,
-        "likes": 7,
+        "views": 553,
+        "likes": 14,
         "comments": 2,
         "shares": 0
       }
@@ -419,7 +393,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -431,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 174,
-        "likes": 8,
+        "views": 1394,
+        "likes": 23,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -513,6 +487,84 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7716486142043999521",
+      "url": "https://www.tiktok.com/@zopinfo/video/7716486142043999521",
+      "detected_at": "2026-12-07T09:07:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 177,
+        "likes": 9,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actufrance_14",
+      "video_id": "7716488685419646241",
+      "url": "https://www.tiktok.com/@actufrance_14/video/7716488685419646241",
+      "detected_at": "2026-12-07T09:17:20+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 140,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "actud5",
+      "video_id": "7716485639214091553",
+      "url": "https://www.tiktok.com/@actud5/video/7716485639214091553",
+      "detected_at": "2026-12-07T09:05:29+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 221,
+        "likes": 11,
+        "comments": 0,
+        "shares": 2
       }
     }
   ]
