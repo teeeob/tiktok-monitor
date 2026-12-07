@@ -128,7 +128,7 @@
     "alerte.min": "7716194106237619489",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7716252838749310241",
+    "remi4max": "7716344149133249825",
     "actud5": "7716212089018125607",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -449,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 39369,
-        "likes": 169,
-        "comments": 10,
-        "shares": 27
+        "views": 169781,
+        "likes": 1589,
+        "comments": 35,
+        "shares": 235
       }
     },
     {
@@ -475,7 +475,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 3324,
-        "likes": 51,
-        "comments": 3,
-        "shares": 34
+        "views": 17333,
+        "likes": 268,
+        "comments": 36,
+        "shares": 169
       }
     },
     {
@@ -501,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 1548,
-        "likes": 30,
-        "comments": 6,
-        "shares": 23
+        "views": 4430,
+        "likes": 120,
+        "comments": 16,
+        "shares": 54
       }
     },
     {
@@ -527,7 +527,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -535,8 +535,8 @@
         }
       ],
       "last_stats": {
-        "views": 154,
-        "likes": 18,
+        "views": 249,
+        "likes": 23,
         "comments": 1,
         "shares": 3
       }
@@ -643,6 +643,32 @@
         "likes": 81,
         "comments": 11,
         "shares": 11
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7716344149133249825",
+      "url": "https://www.tiktok.com/@remi4max/video/7716344149133249825",
+      "detected_at": "2026-12-06T23:56:23+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 74,
+        "likes": 4,
+        "comments": 2,
+        "shares": 0
       }
     }
   ]
