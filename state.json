@@ -177,7 +177,7 @@
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
     "linfo24h00": "7709465861785947425",
-    "flashinfosoff": "7716210588052966695",
+    "flashinfosoff": "7716444362548251943",
     "actupasnet": "7716408468290211105",
     "actualiflash": "7716232641481035041",
     "actufrance70": "7712923967400496423",
@@ -203,32 +203,6 @@
     "nextenews": "7716238524151778599"
   },
   "pending": [
-    {
-      "handle": "oeil_global_news",
-      "video_id": "7716366327774006567",
-      "url": "https://www.tiktok.com/@oeil_global_news/video/7716366327774006567",
-      "detected_at": "2026-12-07T01:22:36+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 13514,
-        "likes": 106,
-        "comments": 4,
-        "shares": 130
-      }
-    },
     {
       "handle": "kat_info",
       "video_id": "7716382071421242663",
@@ -341,6 +315,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 591,
+        "likes": 21,
+        "comments": 0,
+        "shares": 4
+      }
+    },
+    {
+      "handle": "flashinfosoff",
+      "video_id": "7716444362548251943",
+      "url": "https://www.tiktok.com/@flashinfosoff/video/7716444362548251943",
+      "detected_at": "2026-12-07T06:25:22+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 52,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0
+        "views": 54,
+        "likes": 5,
+        "comments": 1,
+        "shares": 15
       }
     }
   ]
