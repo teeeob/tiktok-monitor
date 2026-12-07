@@ -128,7 +128,7 @@
     "alerte.min": "7716474403332148513",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7716344149133249825",
+    "remi4max": "7716494785644645665",
     "actud5": "7716485639214091553",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "flashactufr1",
-      "video_id": "7716365052894285079",
-      "url": "https://www.tiktok.com/@flashactufr1/video/7716365052894285079",
-      "detected_at": "2026-12-07T05:00:00+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 454,
-        "likes": 50,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
       "handle": "zopinfo",
       "video_id": "7716427636930546983",
       "url": "https://www.tiktok.com/@zopinfo/video/7716427636930546983",
@@ -293,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 1224,
-        "likes": 25,
-        "comments": 1,
-        "shares": 2
+        "views": 3114,
+        "likes": 46,
+        "comments": 2,
+        "shares": 6
       }
     },
     {
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 279,
-        "likes": 22,
+        "views": 472,
+        "likes": 34,
         "comments": 0,
         "shares": 0
       }
@@ -419,7 +393,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -431,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 27,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
+        "views": 408,
+        "likes": 29,
+        "comments": 2,
+        "shares": 2
       }
     },
     {
@@ -445,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 222,
-        "likes": 12,
-        "comments": 0,
-        "shares": 2
+        "views": 5176,
+        "likes": 82,
+        "comments": 3,
+        "shares": 44
       }
     },
     {
@@ -471,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,9 +457,9 @@
         }
       ],
       "last_stats": {
-        "views": 26,
-        "likes": 0,
-        "comments": 0,
+        "views": 144,
+        "likes": 7,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -565,6 +539,32 @@
         "likes": 11,
         "comments": 0,
         "shares": 2
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7716494785644645665",
+      "url": "https://www.tiktok.com/@remi4max/video/7716494785644645665",
+      "detected_at": "2026-12-07T09:40:55+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 195,
+        "likes": 7,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
