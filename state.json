@@ -165,7 +165,7 @@
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
-    "flashactufr1": "7715939077035412758",
+    "flashactufr1": "7716365052894285079",
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
     "parallaxeactu": "7715943271595396391",
@@ -203,32 +203,6 @@
     "nextenews": "7716238524151778599"
   },
   "pending": [
-    {
-      "handle": "remi4max",
-      "video_id": "7716344149133249825",
-      "url": "https://www.tiktok.com/@remi4max/video/7716344149133249825",
-      "detected_at": "2026-12-06T23:56:23+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 379,
-        "likes": 18,
-        "comments": 4,
-        "shares": 3
-      }
-    },
     {
       "handle": "oeil_global_news",
       "video_id": "7716366327774006567",
@@ -289,7 +263,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 110,
-        "likes": 7,
-        "comments": 2,
-        "shares": 1
+        "views": 432,
+        "likes": 18,
+        "comments": 5,
+        "shares": 3
       }
     },
     {
@@ -329,6 +303,32 @@
       "last_stats": {
         "views": 102,
         "likes": 6,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "flashactufr1",
+      "video_id": "7716365052894285079",
+      "url": "https://www.tiktok.com/@flashactufr1/video/7716365052894285079",
+      "detected_at": "2026-12-07T05:00:00+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
