@@ -31,7 +31,7 @@
     "mediaflix": "7716577530823691559",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
-    "actu_minute_info": "7716558015322721569",
+    "actu_minute_info": "7716930739698158887",
     "actufranceplus": "7675734936652975393",
     "actu_tv": "7627243916009409794",
     "neuf.officiel": "7706565907652300064",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "essiide",
-      "video_id": "7716851092394429729",
-      "url": "https://www.tiktok.com/@essiide/video/7716851092394429729",
-      "detected_at": "2026-12-08T08:43:40+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 841,
-        "likes": 26,
-        "comments": 3,
-        "shares": 9
-      }
-    },
-    {
       "handle": "laffaire_france",
       "video_id": "7716858047036968231",
       "url": "https://www.tiktok.com/@laffaire_france/video/7716858047036968231",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 1642,
-        "likes": 41,
-        "comments": 2,
-        "shares": 29
+        "views": 8163,
+        "likes": 210,
+        "comments": 8,
+        "shares": 181
       }
     },
     {
@@ -471,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 78,
-        "likes": 3,
+        "views": 115,
+        "likes": 5,
         "comments": 1,
-        "shares": 1
+        "shares": 3
       }
     },
     {
@@ -589,6 +563,32 @@
       "last_stats": {
         "views": 186,
         "likes": 6,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actu_minute_info",
+      "video_id": "7716930739698158887",
+      "url": "https://www.tiktok.com/@actu_minute_info/video/7716930739698158887",
+      "detected_at": "2026-12-08T13:52:40+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 45,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       }
