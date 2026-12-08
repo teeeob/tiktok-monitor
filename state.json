@@ -39,7 +39,7 @@
     "dbrif.off": "7693806010854673696",
     "actualiradar": "7664606975195450657",
     "latiktokinfo": "7664191749606133025",
-    "lejournal.actu2": "7716654908883242242",
+    "lejournal.actu2": "7716205335068871958",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
     "contrelaguerre": "7716278251148021031",
@@ -78,7 +78,7 @@
     "infofrance_fr": "7690323229948366102",
     "actudivers.fr": "7716580174883507495",
     "to.suissra": "7654575792071953696",
-    "essiide": "7716610332562689319",
+    "essiide": "7716851092394429729",
     "univers_doc": "7716692205426969895",
     "infos.tv05": "7715481892467805479",
     "actufrance98": "7680998138773130528",
@@ -203,32 +203,6 @@
     "nextenews": "7716656173268733223"
   },
   "pending": [
-    {
-      "handle": "actuchrono60",
-      "video_id": "7716773472822660385",
-      "url": "https://www.tiktok.com/@actuchrono60/video/7716773472822660385",
-      "detected_at": "2026-12-08T03:42:47+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 25774,
-        "likes": 781,
-        "comments": 20,
-        "shares": 249
-      }
-    },
     {
       "handle": "flashactufr1",
       "video_id": "7716712581100047638",
@@ -461,6 +435,32 @@
         "likes": 3,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "essiide",
+      "video_id": "7716851092394429729",
+      "url": "https://www.tiktok.com/@essiide/video/7716851092394429729",
+      "detected_at": "2026-12-08T08:43:40+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 176,
+        "likes": 14,
+        "comments": 3,
+        "shares": 2
       }
     }
   ]
