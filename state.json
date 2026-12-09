@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7717174111973182759",
+    "zopinfo": "7717191747880750375",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7716980086817213735",
     "actuchrono60": "7717010011498482983",
@@ -263,6 +263,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 665,
+        "likes": 21,
+        "comments": 5,
+        "shares": 2
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7717191747880750375",
+      "url": "https://www.tiktok.com/@zopinfo/video/7717191747880750375",
+      "detected_at": "2026-12-09T06:45:35+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -275,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 166,
-        "likes": 14,
+        "views": 69,
+        "likes": 1,
         "comments": 0,
-        "shares": 1
+        "shares": 0
       }
     }
   ]
