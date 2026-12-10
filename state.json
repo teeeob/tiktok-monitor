@@ -161,7 +161,7 @@
     "hgdjvnfei18": "7715479418575047969",
     "fil_bleu_actu.fr": "7713539730377346337",
     "flash_actu24": "7709826360608345376",
-    "laffaire_france": "7716858047036968231",
+    "laffaire_france": "7717598819281669415",
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
@@ -293,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 9334,
-        "likes": 214,
-        "comments": 8,
-        "shares": 282
+        "views": 17682,
+        "likes": 440,
+        "comments": 18,
+        "shares": 584
       }
     },
     {
@@ -419,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -431,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 113,
-        "likes": 15,
-        "comments": 0,
-        "shares": 2
+        "views": 3696,
+        "likes": 59,
+        "comments": 2,
+        "shares": 73
       }
     },
     {
@@ -445,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 49,
-        "likes": 6,
+        "views": 332,
+        "likes": 32,
         "comments": 0,
-        "shares": 1
+        "shares": 3
       }
     },
     {
@@ -487,6 +487,32 @@
         "likes": 10,
         "comments": 0,
         "shares": 1
+      }
+    },
+    {
+      "handle": "laffaire_france",
+      "video_id": "7717598819281669415",
+      "url": "https://www.tiktok.com/@laffaire_france/video/7717598819281669415",
+      "detected_at": "2026-12-10T09:05:33+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 134,
+        "likes": 14,
+        "comments": 0,
+        "shares": 2
       }
     }
   ]
