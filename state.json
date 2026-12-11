@@ -78,7 +78,7 @@
     "infofrance_fr": "7690323229948366102",
     "actudivers.fr": "7717701925226958113",
     "to.suissra": "7654575792071953696",
-    "essiide": "7717704152574479649",
+    "essiide": "7717964292171042087",
     "univers_doc": "7716692205426969895",
     "infos.tv05": "7717366389614431527",
     "actufrance98": "7680998138773130528",
@@ -215,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -223,7 +223,7 @@
         }
       ],
       "last_stats": {
-        "views": 251,
+        "views": 347,
         "likes": 9,
         "comments": 1,
         "shares": 0
@@ -341,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -353,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 209,
-        "likes": 15,
-        "comments": 0,
-        "shares": 0
+        "views": 2874,
+        "likes": 61,
+        "comments": 1,
+        "shares": 22
       }
     },
     {
@@ -367,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 48,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0
+        "views": 1258,
+        "likes": 37,
+        "comments": 4,
+        "shares": 2
       }
     },
     {
@@ -390,6 +390,32 @@
       "video_id": "7717953359130414375",
       "url": "https://www.tiktok.com/@contrelaguerre/video/7717953359130414375",
       "detected_at": "2026-12-11T08:00:52+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 385,
+        "likes": 10,
+        "comments": 0,
+        "shares": 6
+      }
+    },
+    {
+      "handle": "essiide",
+      "video_id": "7717964292171042087",
+      "url": "https://www.tiktok.com/@essiide/video/7717964292171042087",
+      "detected_at": "2026-12-11T08:43:27+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -405,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 242,
-        "likes": 8,
-        "comments": 0,
-        "shares": 6
+        "views": 122,
+        "likes": 12,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
