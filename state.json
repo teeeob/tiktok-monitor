@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "francedecouvertes",
-      "video_id": "7717800911866727719",
-      "url": "https://www.tiktok.com/@francedecouvertes/video/7717800911866727719",
-      "detected_at": "2026-12-10T22:09:25+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 5204,
-        "likes": 84,
-        "comments": 2,
-        "shares": 13
-      }
-    },
-    {
       "handle": "buzzalerte",
       "video_id": "7717807832061594919",
       "url": "https://www.tiktok.com/@buzzalerte/video/7717807832061594919",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 144,
-        "likes": 4,
+        "views": 232,
+        "likes": 5,
         "comments": 0,
         "shares": 0
       }
