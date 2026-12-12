@@ -79,14 +79,14 @@
     "actudivers.fr": "7718164526721551649",
     "to.suissra": "7654575792071953696",
     "essiide": "7718077100309220647",
-    "univers_doc": "7716692205426969895",
+    "univers_doc": "7718263280606727457",
     "infos.tv05": "7718095809266371879",
     "actufrance98": "7680998138773130528",
     "lesignal.fr": "7672033344347016481",
     "actunews_tv": "7653174359816686880",
     "actufrance_14": "7718118106807242017",
     "actualitgeo": "7626086707489787158",
-    "buzzalerte": "7718167429515365665",
+    "buzzalerte": "7718268395120037153",
     "alarmeinfos": "7660874459221478688",
     "_alertesinfos_": "7548877178239192342",
     "actubrutefr": "7625713560387177750",
@@ -237,6 +237,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 143,
+        "likes": 4,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "univers_doc",
+      "video_id": "7718263280606727457",
+      "url": "https://www.tiktok.com/@univers_doc/video/7718263280606727457",
+      "detected_at": "2026-12-12T04:05:14+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -249,9 +275,35 @@
         }
       ],
       "last_stats": {
-        "views": 28,
+        "views": 34,
+        "likes": 5,
+        "comments": 0,
+        "shares": 3
+      }
+    },
+    {
+      "handle": "buzzalerte",
+      "video_id": "7718268395120037153",
+      "url": "https://www.tiktok.com/@buzzalerte/video/7718268395120037153",
+      "detected_at": "2026-12-12T04:25:02+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 26,
         "likes": 1,
-        "comments": 1,
+        "comments": 0,
         "shares": 0
       }
     }
