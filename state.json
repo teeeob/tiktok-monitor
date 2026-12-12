@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actufiles.fr",
-      "video_id": "7718206967658892577",
-      "url": "https://www.tiktok.com/@actufiles.fr/video/7718206967658892577",
-      "detected_at": "2026-12-12T00:25:14+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 244,
-        "likes": 35,
-        "comments": 0,
-        "shares": 2
-      }
-    },
-    {
       "handle": "kat_info",
       "video_id": "7718252005369597217",
       "url": "https://www.tiktok.com/@kat_info/video/7718252005369597217",
@@ -263,7 +237,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -275,9 +249,9 @@
         }
       ],
       "last_stats": {
-        "views": 34,
-        "likes": 5,
-        "comments": 0,
+        "views": 157,
+        "likes": 11,
+        "comments": 1,
         "shares": 3
       }
     },
@@ -289,7 +263,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 26,
-        "likes": 1,
+        "views": 169,
+        "likes": 7,
         "comments": 0,
         "shares": 0
       }
