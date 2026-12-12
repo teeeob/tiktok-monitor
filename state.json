@@ -177,7 +177,7 @@
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
     "linfo24h00": "7709465861785947425",
-    "flashinfosoff": "7718376751981727009",
+    "flashinfosoff": "7718426510918520103",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7717696080565046567",
     "actufrance70": "7712923967400496423",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actufrance_33",
-      "video_id": "7718353116944502049",
-      "url": "https://www.tiktok.com/@actufrance_33/video/7718353116944502049",
-      "detected_at": "2026-12-12T09:52:19+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 668,
-        "likes": 32,
-        "comments": 4,
-        "shares": 2
-      }
-    },
     {
       "handle": "actufrance36",
       "video_id": "7718359093345488167",
@@ -501,7 +475,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 444,
-        "likes": 8,
+        "views": 629,
+        "likes": 11,
         "comments": 0,
-        "shares": 2
+        "shares": 3
       }
     },
     {
@@ -527,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -535,8 +509,8 @@
         }
       ],
       "last_stats": {
-        "views": 220,
-        "likes": 8,
+        "views": 363,
+        "likes": 10,
         "comments": 0,
         "shares": 1
       }
@@ -799,6 +773,32 @@
         "likes": 8,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "flashinfosoff",
+      "video_id": "7718426510918520103",
+      "url": "https://www.tiktok.com/@flashinfosoff/video/7718426510918520103",
+      "detected_at": "2026-12-12T14:37:09+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1710,
+        "likes": 35,
+        "comments": 5,
+        "shares": 42
       }
     }
   ]
