@@ -39,7 +39,7 @@
     "dbrif.off": "7693806010854673696",
     "actualiradar": "7664606975195450657",
     "latiktokinfo": "7664191749606133025",
-    "lejournal.actu2": "7718502289597582614",
+    "lejournal.actu2": "7718543825035169046",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
     "contrelaguerre": "7717953359130414375",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "parallaxeactu",
-      "video_id": "7718469186388774177",
-      "url": "https://www.tiktok.com/@parallaxeactu/video/7718469186388774177",
-      "detected_at": "2026-12-12T17:22:39+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 47972,
-        "likes": 562,
-        "comments": 42,
-        "shares": 28
-      }
-    },
-    {
       "handle": "actudivers.fr",
       "video_id": "7718486998792654113",
       "url": "https://www.tiktok.com/@actudivers.fr/video/7718486998792654113",
@@ -345,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -353,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 1123,
-        "likes": 32,
-        "comments": 2,
-        "shares": 4
+        "views": 3538,
+        "likes": 79,
+        "comments": 3,
+        "shares": 40
       }
     },
     {
@@ -371,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 205,
-        "likes": 13,
-        "comments": 0,
-        "shares": 2
+        "views": 417,
+        "likes": 17,
+        "comments": 1,
+        "shares": 4
       }
     },
     {
@@ -423,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 1312,
-        "likes": 55,
-        "comments": 2,
-        "shares": 3
+        "views": 20345,
+        "likes": 413,
+        "comments": 20,
+        "shares": 261
       }
     },
     {
@@ -449,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 480,
-        "likes": 23,
+        "views": 703,
+        "likes": 32,
         "comments": 1,
-        "shares": 1
+        "shares": 4
       }
     },
     {
@@ -605,7 +579,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -613,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 320,
-        "likes": 8,
+        "views": 543,
+        "likes": 14,
         "comments": 1,
-        "shares": 1
+        "shares": 2
       }
     },
     {
@@ -809,7 +783,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -821,8 +795,8 @@
         }
       ],
       "last_stats": {
-        "views": 64,
-        "likes": 6,
+        "views": 280,
+        "likes": 9,
         "comments": 0,
         "shares": 0
       }
@@ -835,7 +809,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -847,10 +821,10 @@
         }
       ],
       "last_stats": {
-        "views": 190,
-        "likes": 14,
-        "comments": 0,
-        "shares": 0
+        "views": 1399,
+        "likes": 34,
+        "comments": 1,
+        "shares": 2
       }
     },
     {
@@ -929,6 +903,32 @@
         "likes": 8,
         "comments": 1,
         "shares": 2
+      }
+    },
+    {
+      "handle": "lejournal.actu2",
+      "video_id": "7718543825035169046",
+      "url": "https://www.tiktok.com/@lejournal.actu2/video/7718543825035169046",
+      "detected_at": "2026-12-12T22:15:35+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 116,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
