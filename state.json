@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actuenbref.tv",
-      "video_id": "7718153190914510113",
-      "url": "https://www.tiktok.com/@actuenbref.tv/video/7718153190914510113",
-      "detected_at": "2026-12-11T20:56:24+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 43301,
-        "likes": 761,
-        "comments": 38,
-        "shares": 440
-      }
-    },
-    {
       "handle": "france24infos",
       "video_id": "7718161535083842849",
       "url": "https://www.tiktok.com/@france24infos/video/7718161535083842849",
@@ -423,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,8 +405,8 @@
         }
       ],
       "last_stats": {
-        "views": 405,
-        "likes": 17,
+        "views": 485,
+        "likes": 18,
         "comments": 1,
         "shares": 1
       }
