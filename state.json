@@ -198,37 +198,11 @@
     "franceflash4": "7718047697957129511",
     "franceactudirect1": "7717411802790759719",
     "elyainfo": "7711622085944069409",
-    "actufiles.fr": "7717659017232829729",
+    "actufiles.fr": "7718206967658892577",
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "neratepaslinfo",
-      "video_id": "7718124353006652711",
-      "url": "https://www.tiktok.com/@neratepaslinfo/video/7718124353006652711",
-      "detected_at": "2026-12-11T19:04:29+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 178,
-        "likes": 6,
-        "comments": 0,
-        "shares": 0
-      }
-    },
     {
       "handle": "actuenbref.tv",
       "video_id": "7718135426459946273",
@@ -449,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 5904,
-        "likes": 117,
-        "comments": 4,
-        "shares": 12
+        "views": 22410,
+        "likes": 670,
+        "comments": 9,
+        "shares": 31
       }
     },
     {
@@ -643,6 +617,32 @@
         "likes": 17,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "actufiles.fr",
+      "video_id": "7718206967658892577",
+      "url": "https://www.tiktok.com/@actufiles.fr/video/7718206967658892577",
+      "detected_at": "2026-12-12T00:25:14+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 29,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
