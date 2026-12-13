@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "zopinfo",
-      "video_id": "7718725657542298919",
-      "url": "https://www.tiktok.com/@zopinfo/video/7718725657542298919",
-      "detected_at": "2026-12-13T09:58:00+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4662,
-        "likes": 78,
-        "comments": 2,
-        "shares": 69
-      }
-    },
-    {
       "handle": "actuone.tv1",
       "video_id": "7718734077263760662",
       "url": "https://www.tiktok.com/@actuone.tv1/video/7718734077263760662",
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,9 +587,9 @@
         }
       ],
       "last_stats": {
-        "views": 57,
-        "likes": 2,
-        "comments": 0,
+        "views": 965,
+        "likes": 10,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -627,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,9 +613,9 @@
         }
       ],
       "last_stats": {
-        "views": 56,
-        "likes": 0,
-        "comments": 0,
+        "views": 204,
+        "likes": 10,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -679,7 +653,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -691,10 +665,10 @@
         }
       ],
       "last_stats": {
-        "views": 210,
-        "likes": 15,
-        "comments": 0,
-        "shares": 10
+        "views": 1358,
+        "likes": 58,
+        "comments": 4,
+        "shares": 15
       }
     },
     {
@@ -731,7 +705,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -743,10 +717,10 @@
         }
       ],
       "last_stats": {
-        "views": 356,
-        "likes": 17,
-        "comments": 1,
-        "shares": 0
+        "views": 757,
+        "likes": 28,
+        "comments": 2,
+        "shares": 3
       }
     }
   ]
