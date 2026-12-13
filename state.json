@@ -198,37 +198,11 @@
     "franceflash4": "7718502642191764769",
     "franceactudirect1": "7718535036881997089",
     "elyainfo": "7718852680424246567",
-    "actufiles.fr": "7718206967658892577",
+    "actufiles.fr": "7718925245414952225",
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "alerte.min",
-      "video_id": "7718845458591927591",
-      "url": "https://www.tiktok.com/@alerte.min/video/7718845458591927591",
-      "detected_at": "2026-12-13T17:42:49+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 16270,
-        "likes": 189,
-        "comments": 7,
-        "shares": 181
-      }
-    },
     {
       "handle": "france24infos",
       "video_id": "7718851570980506919",
@@ -669,6 +643,32 @@
         "likes": 20,
         "comments": 1,
         "shares": 11
+      }
+    },
+    {
+      "handle": "actufiles.fr",
+      "video_id": "7718925245414952225",
+      "url": "https://www.tiktok.com/@actufiles.fr/video/7718925245414952225",
+      "detected_at": "2026-12-13T22:52:32+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 33,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
