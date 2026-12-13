@@ -125,7 +125,7 @@
     "jtmonde1": "7718762712863493409",
     "le_signalfr": "7710291133884026145",
     "bazar_clubfr": "7616428878394952982",
-    "alerte.min": "7718750745096506663",
+    "alerte.min": "7718771380224789793",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
     "remi4max": "7718761277966896423",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "neratepaslinfo",
-      "video_id": "7718695683489811751",
-      "url": "https://www.tiktok.com/@neratepaslinfo/video/7718695683489811751",
-      "detected_at": "2026-12-13T08:01:48+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 207,
-        "likes": 4,
-        "comments": 2,
-        "shares": 0
-      }
-    },
     {
       "handle": "leradar.fr33",
       "video_id": "7718697183687511335",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 1851,
-        "likes": 28,
-        "comments": 0,
-        "shares": 14
+        "views": 4662,
+        "likes": 78,
+        "comments": 2,
+        "shares": 69
       }
     },
     {
@@ -523,7 +497,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 414,
-        "likes": 35,
-        "comments": 0,
-        "shares": 0
+        "views": 1870,
+        "likes": 59,
+        "comments": 4,
+        "shares": 2
       }
     },
     {
@@ -643,6 +617,32 @@
         "likes": 13,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "alerte.min",
+      "video_id": "7718771380224789793",
+      "url": "https://www.tiktok.com/@alerte.min/video/7718771380224789793",
+      "detected_at": "2026-12-13T12:55:21+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 117,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
