@@ -152,7 +152,7 @@
     "minutepeople.fr": "7718584858880134433",
     "lemondeact": "7718384500308200743",
     "actuplus_info": "7717770303891459367",
-    "leradar.fr33": "7718872875796630817",
+    "leradar.fr33": "7719069232633367847",
     "lepointactuu": "7704694550404566305",
     "logikinfo": "7696790052050881814",
     "faits.divers.fr5": "7718818818453277991",
@@ -289,7 +289,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 117,
-        "likes": 15,
-        "comments": 0,
-        "shares": 0
+        "views": 2067,
+        "likes": 46,
+        "comments": 3,
+        "shares": 4
       }
     },
     {
@@ -341,6 +341,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 2791,
+        "likes": 42,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "leradar.fr33",
+      "video_id": "7719069232633367847",
+      "url": "https://www.tiktok.com/@leradar.fr33/video/7719069232633367847",
+      "detected_at": "2026-12-14T08:11:25+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,8 +379,8 @@
         }
       ],
       "last_stats": {
-        "views": 227,
-        "likes": 15,
+        "views": 123,
+        "likes": 3,
         "comments": 0,
         "shares": 0
       }
