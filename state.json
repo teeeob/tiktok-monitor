@@ -42,7 +42,7 @@
     "lejournal.actu2": "7718543825035169046",
     "en.bref_": "7639431069082586401",
     "509stories": "7711543395306573089",
-    "contrelaguerre": "7718658604106108199",
+    "contrelaguerre": "7719216116173638945",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7718786263167372567",
     "actuenbref.tv": "7718153190914510113",
@@ -80,7 +80,7 @@
     "to.suissra": "7654575792071953696",
     "essiide": "7719190570844818727",
     "univers_doc": "7718263280606727457",
-    "infos.tv05": "7719151839244995879",
+    "infos.tv05": "7719216882351476001",
     "actufrance98": "7680998138773130528",
     "lesignal.fr": "7672033344347016481",
     "actunews_tv": "7653174359816686880",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "hgdjvnfei18",
-      "video_id": "7719138580920077607",
-      "url": "https://www.tiktok.com/@hgdjvnfei18/video/7719138580920077607",
-      "detected_at": "2026-12-14T12:40:05+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 13414,
-        "likes": 120,
-        "comments": 7,
-        "shares": 19
-      }
-    },
     {
       "handle": "acturium",
       "video_id": "7719145547793288487",
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,8 +587,8 @@
         }
       ],
       "last_stats": {
-        "views": 31,
-        "likes": 0,
+        "views": 368,
+        "likes": 6,
         "comments": 0,
         "shares": 0
       }
@@ -627,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,10 +613,10 @@
         }
       ],
       "last_stats": {
-        "views": 135,
-        "likes": 5,
-        "comments": 0,
-        "shares": 0
+        "views": 6808,
+        "likes": 86,
+        "comments": 3,
+        "shares": 12
       }
     },
     {
@@ -825,6 +799,58 @@
         "likes": 29,
         "comments": 4,
         "shares": 34
+      }
+    },
+    {
+      "handle": "contrelaguerre",
+      "video_id": "7719216116173638945",
+      "url": "https://www.tiktok.com/@contrelaguerre/video/7719216116173638945",
+      "detected_at": "2026-12-14T17:41:05+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 171,
+        "likes": 13,
+        "comments": 2,
+        "shares": 6
+      }
+    },
+    {
+      "handle": "infos.tv05",
+      "video_id": "7719216882351476001",
+      "url": "https://www.tiktok.com/@infos.tv05/video/7719216882351476001",
+      "detected_at": "2026-12-14T17:44:09+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 14,
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
