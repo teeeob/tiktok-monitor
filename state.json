@@ -22,7 +22,7 @@
     "journalsudouest": "7700658436958178592",
     "zopinfo": "7719501236315131169",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7719430095059963169",
+    "actualitetiktok61": "7719509054082649377",
     "actuchrono60": "7718409426733993249",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -91,7 +91,7 @@
     "_alertesinfos_": "7548877178239192342",
     "actubrutefr": "7625713560387177750",
     "actualits.du.jour58": "7653476439332834593",
-    "acturium": "7719477133864701223",
+    "acturium": "7719512742863916327",
     "lecoin.info": "7637653352595131670",
     "actufrance.tv": "7717385889277693223",
     "le.journalrapide": "7639787351190834465",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "essiide",
-      "video_id": "7719431932706180391",
-      "url": "https://www.tiktok.com/@essiide/video/7719431932706180391",
-      "detected_at": "2026-12-15T07:38:50+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 6602,
-        "likes": 100,
-        "comments": 2,
-        "shares": 211
-      }
-    },
     {
       "handle": "acturium",
       "video_id": "7719442874336562471",
@@ -549,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,8 +535,8 @@
         }
       ],
       "last_stats": {
-        "views": 68,
-        "likes": 3,
+        "views": 138,
+        "likes": 8,
         "comments": 0,
         "shares": 1
       }
@@ -643,6 +617,58 @@
         "likes": 33,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7719509054082649377",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7719509054082649377",
+      "detected_at": "2026-12-15T12:37:59+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 147,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "acturium",
+      "video_id": "7719512742863916327",
+      "url": "https://www.tiktok.com/@acturium/video/7719512742863916327",
+      "detected_at": "2026-12-15T12:52:05+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 142,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
