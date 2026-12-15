@@ -71,7 +71,7 @@
     "info20fr": "7719577959551569191",
     "kat_info": "7719353918064446753",
     "pandadunet": "7665356751616609568",
-    "actufrance_33": "7719503117036965159",
+    "actufrance_33": "7719589866668903719",
     "actu.le.fran843": "7655044164291169568",
     "france.actu02": "7717651496724188449",
     "actu.choc1": "7673018569768062240",
@@ -181,7 +181,7 @@
     "actupasnet": "7717340662227586337",
     "actualiflash": "7716618933440220449",
     "actufrance70": "7712923967400496423",
-    "faisdivers.fr": "7719230013177908519",
+    "faisdivers.fr": "7719587980440014119",
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7717395356065025319",
@@ -203,58 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actualitetiktok61",
-      "video_id": "7719509054082649377",
-      "url": "https://www.tiktok.com/@actualitetiktok61/video/7719509054082649377",
-      "detected_at": "2026-12-15T12:37:59+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1520,
-        "likes": 18,
-        "comments": 2,
-        "shares": 0
-      }
-    },
-    {
-      "handle": "acturium",
-      "video_id": "7719512742863916327",
-      "url": "https://www.tiktok.com/@acturium/video/7719512742863916327",
-      "detected_at": "2026-12-15T12:52:05+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4256,
-        "likes": 145,
-        "comments": 6,
-        "shares": 41
-      }
-    },
     {
       "handle": "mediaflix",
       "video_id": "7719517597611461921",
@@ -371,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 16734,
-        "likes": 356,
-        "comments": 149,
-        "shares": 75
+        "views": 74357,
+        "likes": 2882,
+        "comments": 737,
+        "shares": 596
       }
     },
     {
@@ -397,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,8 +353,8 @@
         }
       ],
       "last_stats": {
-        "views": 68,
-        "likes": 1,
+        "views": 191,
+        "likes": 3,
         "comments": 0,
         "shares": 0
       }
@@ -601,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 120,
-        "likes": 4,
-        "comments": 1,
-        "shares": 2
+        "views": 3098,
+        "likes": 48,
+        "comments": 5,
+        "shares": 37
       }
     },
     {
@@ -642,6 +590,58 @@
         "views": 274,
         "likes": 32,
         "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actufrance_33",
+      "video_id": "7719589866668903719",
+      "url": "https://www.tiktok.com/@actufrance_33/video/7719589866668903719",
+      "detected_at": "2026-12-15T17:51:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 203,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "faisdivers.fr",
+      "video_id": "7719587980440014119",
+      "url": "https://www.tiktok.com/@faisdivers.fr/video/7719587980440014119",
+      "detected_at": "2026-12-15T17:44:10+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 163,
+        "likes": 11,
+        "comments": 0,
         "shares": 0
       }
     }
