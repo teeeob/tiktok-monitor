@@ -28,7 +28,7 @@
     "actuflashh": "7691346429910027552",
     "askyp.france": "7706770843677773088",
     "infofrance.tv": "7717431009150504231",
-    "mediaflix": "7719303700694469921",
+    "mediaflix": "7719517597611461921",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
     "actu_minute_info": "7719180616708738337",
@@ -50,7 +50,7 @@
     "langlecurieux": "7717352568392879382",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7719396289800080679",
+    "journalfrancetv": "7719517888654232865",
     "ora_418": "7708413510144871712",
     "actufrance36": "7719415854571474215",
     "france24infos": "7719288461349653799",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "acturium",
-      "video_id": "7719442874336562471",
-      "url": "https://www.tiktok.com/@acturium/video/7719442874336562471",
-      "detected_at": "2026-12-15T08:21:03+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 7786,
-        "likes": 167,
-        "comments": 3,
-        "shares": 2
-      }
-    },
-    {
       "handle": "franceflash4",
       "video_id": "7719352316142357799",
       "url": "https://www.tiktok.com/@franceflash4/video/7719352316142357799",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 262,
-        "likes": 9,
+        "views": 268,
+        "likes": 10,
         "comments": 1,
         "shares": 0
       }
@@ -345,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -353,8 +327,8 @@
         }
       ],
       "last_stats": {
-        "views": 311,
-        "likes": 27,
+        "views": 412,
+        "likes": 29,
         "comments": 2,
         "shares": 2
       }
@@ -397,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 822,
-        "likes": 41,
-        "comments": 3,
-        "shares": 1
+        "views": 4337,
+        "likes": 152,
+        "comments": 16,
+        "shares": 25
       }
     },
     {
@@ -549,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 198,
-        "likes": 12,
-        "comments": 1,
-        "shares": 1
+        "views": 1193,
+        "likes": 37,
+        "comments": 4,
+        "shares": 2
       }
     },
     {
@@ -575,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 167,
-        "likes": 8,
+        "views": 716,
+        "likes": 21,
         "comments": 0,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 267,
-        "likes": 33,
-        "comments": 1,
-        "shares": 1
+        "views": 569,
+        "likes": 45,
+        "comments": 4,
+        "shares": 3
       }
     },
     {
@@ -669,6 +643,58 @@
         "likes": 10,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "mediaflix",
+      "video_id": "7719517597611461921",
+      "url": "https://www.tiktok.com/@mediaflix/video/7719517597611461921",
+      "detected_at": "2026-12-15T13:11:11+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 110,
+        "likes": 9,
+        "comments": 0,
+        "shares": 2
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7719517888654232865",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7719517888654232865",
+      "detected_at": "2026-12-15T13:12:21+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 551,
+        "likes": 27,
+        "comments": 2,
+        "shares": 1
       }
     }
   ]
