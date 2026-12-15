@@ -22,7 +22,7 @@
     "journalsudouest": "7700658436958178592",
     "zopinfo": "7719421476071345441",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7719211401184693543",
+    "actualitetiktok61": "7719430095059963169",
     "actuchrono60": "7718409426733993249",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -78,7 +78,7 @@
     "infofrance_fr": "7690323229948366102",
     "actudivers.fr": "7719246385517825319",
     "to.suissra": "7654575792071953696",
-    "essiide": "7719190570844818727",
+    "essiide": "7719431932706180391",
     "univers_doc": "7718263280606727457",
     "infos.tv05": "7719216882351476001",
     "actufrance98": "7680998138773130528",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "kat_info",
-      "video_id": "7719353918064446753",
-      "url": "https://www.tiktok.com/@kat_info/video/7719353918064446753",
-      "detected_at": "2026-12-15T02:37:21+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1085,
-        "likes": 13,
-        "comments": 2,
-        "shares": 3
-      }
-    },
     {
       "handle": "journalfrancetv",
       "video_id": "7719396289800080679",
@@ -367,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 23,
-        "likes": 1,
-        "comments": 0,
-        "shares": 1
+        "views": 1363,
+        "likes": 40,
+        "comments": 2,
+        "shares": 16
       }
     },
     {
@@ -393,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -405,8 +379,8 @@
         }
       ],
       "last_stats": {
-        "views": 96,
-        "likes": 5,
+        "views": 148,
+        "likes": 9,
         "comments": 0,
         "shares": 0
       }
@@ -487,6 +461,58 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7719430095059963169",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7719430095059963169",
+      "detected_at": "2026-12-15T07:31:50+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 183,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "essiide",
+      "video_id": "7719431932706180391",
+      "url": "https://www.tiktok.com/@essiide/video/7719431932706180391",
+      "detected_at": "2026-12-15T07:38:50+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 174,
+        "likes": 6,
+        "comments": 1,
+        "shares": 2
       }
     }
   ]
