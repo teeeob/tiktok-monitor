@@ -78,7 +78,7 @@
     "infofrance_fr": "7690323229948366102",
     "actudivers.fr": "7719246385517825319",
     "to.suissra": "7654575792071953696",
-    "essiide": "7719431932706180391",
+    "essiide": "7719574779807780129",
     "univers_doc": "7718263280606727457",
     "infos.tv05": "7719216882351476001",
     "actufrance98": "7680998138773130528",
@@ -203,58 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "francedirectinfo",
-      "video_id": "7719495595781524769",
-      "url": "https://www.tiktok.com/@francedirectinfo/video/7719495595781524769",
-      "detected_at": "2026-12-15T11:45:44+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 229,
-        "likes": 8,
-        "comments": 0,
-        "shares": 1
-      }
-    },
-    {
-      "handle": "zopinfo",
-      "video_id": "7719501236315131169",
-      "url": "https://www.tiktok.com/@zopinfo/video/7719501236315131169",
-      "detected_at": "2026-12-15T12:07:41+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4307,
-        "likes": 75,
-        "comments": 4,
-        "shares": 22
-      }
-    },
     {
       "handle": "actuone.tv1",
       "video_id": "7719501817419222294",
@@ -423,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 252,
-        "likes": 12,
-        "comments": 0,
-        "shares": 0
+        "views": 381,
+        "likes": 15,
+        "comments": 1,
+        "shares": 1
       }
     },
     {
@@ -449,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 441,
-        "likes": 22,
+        "views": 826,
+        "likes": 24,
         "comments": 1,
-        "shares": 2
+        "shares": 9
       }
     },
     {
@@ -575,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 328,
-        "likes": 18,
-        "comments": 0,
-        "shares": 0
+        "views": 3500,
+        "likes": 49,
+        "comments": 1,
+        "shares": 3
       }
     },
     {
@@ -627,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 219,
-        "likes": 5,
+        "views": 493,
+        "likes": 13,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -653,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +613,10 @@
         }
       ],
       "last_stats": {
-        "views": 207,
-        "likes": 21,
+        "views": 564,
+        "likes": 27,
         "comments": 1,
-        "shares": 1
+        "shares": 3
       }
     },
     {
@@ -695,6 +643,32 @@
         "likes": 2,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "essiide",
+      "video_id": "7719574779807780129",
+      "url": "https://www.tiktok.com/@essiide/video/7719574779807780129",
+      "detected_at": "2026-12-15T16:52:58+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 120,
+        "likes": 4,
+        "comments": 1,
+        "shares": 2
       }
     }
   ]
