@@ -69,7 +69,7 @@
     "enbref33": "7667628668490894624",
     "infofrance.24": "7702159866802097440",
     "info20fr": "7719629222217567521",
-    "kat_info": "7719353918064446753",
+    "kat_info": "7719743467424943393",
     "pandadunet": "7665356751616609568",
     "actufrance_33": "7719589866668903719",
     "actu.le.fran843": "7655044164291169568",
@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "langlecurieux",
-      "video_id": "7719663670632008982",
-      "url": "https://www.tiktok.com/@langlecurieux/video/7719663670632008982",
-      "detected_at": "2026-12-15T22:40:27+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 7519,
-        "likes": 158,
-        "comments": 4,
-        "shares": 9
-      }
-    },
-    {
-      "handle": "francemonde1",
-      "video_id": "7719668570120129831",
-      "url": "https://www.tiktok.com/@francemonde1/video/7719668570120129831",
-      "detected_at": "2026-12-15T22:57:07+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 370,
-        "likes": 25,
-        "comments": 0,
-        "shares": 36
-      }
-    },
-    {
       "handle": "leradar.fr33",
       "video_id": "7719676361631173921",
       "url": "https://www.tiktok.com/@leradar.fr33/video/7719676361631173921",
@@ -319,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +275,8 @@
         }
       ],
       "last_stats": {
-        "views": 277,
-        "likes": 38,
+        "views": 337,
+        "likes": 40,
         "comments": 0,
         "shares": 0
       }
@@ -381,6 +329,32 @@
       "last_stats": {
         "views": 153,
         "likes": 13,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "kat_info",
+      "video_id": "7719743467424943393",
+      "url": "https://www.tiktok.com/@kat_info/video/7719743467424943393",
+      "detected_at": "2026-12-16T03:47:38+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 6,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
