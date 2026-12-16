@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "parallaxeactu",
-      "video_id": "7719678954302459169",
-      "url": "https://www.tiktok.com/@parallaxeactu/video/7719678954302459169",
-      "detected_at": "2026-12-15T23:37:38+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 13282,
-        "likes": 332,
-        "comments": 18,
-        "shares": 21
-      }
-    },
-    {
       "handle": "alarmeactu",
       "video_id": "7719698154551020839",
       "url": "https://www.tiktok.com/@alarmeactu/video/7719698154551020839",
@@ -282,32 +256,6 @@
       }
     },
     {
-      "handle": "buzzalerte",
-      "video_id": "7719682119194119463",
-      "url": "https://www.tiktok.com/@buzzalerte/video/7719682119194119463",
-      "detected_at": "2026-12-15T23:49:45+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 153,
-        "likes": 13,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
       "handle": "kat_info",
       "video_id": "7719743467424943393",
       "url": "https://www.tiktok.com/@kat_info/video/7719743467424943393",
@@ -315,7 +263,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -327,7 +275,7 @@
         }
       ],
       "last_stats": {
-        "views": 6,
+        "views": 23,
         "likes": 0,
         "comments": 0,
         "shares": 0
