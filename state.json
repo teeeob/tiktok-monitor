@@ -128,7 +128,7 @@
     "alerte.min": "7719905144531373345",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
-    "remi4max": "7719803277604424999",
+    "remi4max": "7719959895482600737",
     "actud5": "7719826394674449697",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
@@ -227,32 +227,6 @@
         "likes": 164,
         "comments": 5,
         "shares": 183
-      }
-    },
-    {
-      "handle": "unmomentactu",
-      "video_id": "7719887985730161959",
-      "url": "https://www.tiktok.com/@unmomentactu/video/7719887985730161959",
-      "detected_at": "2026-12-16T13:08:15+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 442,
-        "likes": 33,
-        "comments": 0,
-        "shares": 1
       }
     },
     {
@@ -371,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 287,
-        "likes": 19,
+        "views": 943,
+        "likes": 33,
         "comments": 0,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -471,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 66,
-        "likes": 3,
+        "views": 320,
+        "likes": 18,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -539,6 +513,32 @@
         "likes": 4,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "remi4max",
+      "video_id": "7719959895482600737",
+      "url": "https://www.tiktok.com/@remi4max/video/7719959895482600737",
+      "detected_at": "2026-12-16T17:47:22+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 244,
+        "likes": 11,
+        "comments": 0,
+        "shares": 1
       }
     }
   ]
