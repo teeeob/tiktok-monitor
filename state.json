@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "alarmeactu",
-      "video_id": "7719702775189310753",
-      "url": "https://www.tiktok.com/@alarmeactu/video/7719702775189310753",
-      "detected_at": "2026-12-16T01:10:12+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 326,
-        "likes": 20,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
       "handle": "kat_info",
       "video_id": "7719743467424943393",
       "url": "https://www.tiktok.com/@kat_info/video/7719743467424943393",
@@ -263,7 +237,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -275,8 +249,8 @@
         }
       ],
       "last_stats": {
-        "views": 42,
-        "likes": 4,
+        "views": 321,
+        "likes": 17,
         "comments": 0,
         "shares": 0
       }
