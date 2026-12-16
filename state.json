@@ -50,7 +50,7 @@
     "langlecurieux": "7719663670632008982",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7719517888654232865",
+    "journalfrancetv": "7719771260909063463",
     "ora_418": "7708413510144871712",
     "actufrance36": "7719640537917050151",
     "france24infos": "7719636040490683687",
@@ -205,32 +205,6 @@
   "pending": [
     {
       "handle": "alarmeactu",
-      "video_id": "7719698154551020839",
-      "url": "https://www.tiktok.com/@alarmeactu/video/7719698154551020839",
-      "detected_at": "2026-12-16T00:52:39+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 337,
-        "likes": 40,
-        "comments": 0,
-        "shares": 0
-      }
-    },
-    {
-      "handle": "alarmeactu",
       "video_id": "7719702775189310753",
       "url": "https://www.tiktok.com/@alarmeactu/video/7719702775189310753",
       "detected_at": "2026-12-16T01:10:12+00:00",
@@ -305,6 +279,32 @@
         "likes": 4,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7719771260909063463",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7719771260909063463",
+      "detected_at": "2026-12-16T05:35:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 688,
+        "likes": 26,
+        "comments": 3,
+        "shares": 2
       }
     }
   ]
