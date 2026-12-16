@@ -50,7 +50,7 @@
     "langlecurieux": "7719663670632008982",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7719771260909063463",
+    "journalfrancetv": "7719889882017041703",
     "ora_418": "7708413510144871712",
     "actufrance36": "7719640537917050151",
     "france24infos": "7719636040490683687",
@@ -100,7 +100,7 @@
     "la.france.avenir2026": "7635227515635731734",
     "laminuteactu.tv": "7643465349840538912",
     "oeil_global_news": "7716366327774006567",
-    "unmomentactu": "7719470808967482657",
+    "unmomentactu": "7719887985730161959",
     "franceecho": "7715566461384707361",
     "franceavifactu": "7655787451516079392",
     "adrenatv.france": "7634530119930973442",
@@ -397,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,7 +405,7 @@
         }
       ],
       "last_stats": {
-        "views": 28,
+        "views": 35,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -627,6 +627,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1480,
+        "likes": 59,
+        "comments": 4,
+        "shares": 4
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7719889882017041703",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7719889882017041703",
+      "detected_at": "2026-12-16T13:15:39+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -639,9 +665,35 @@
         }
       ],
       "last_stats": {
-        "views": 397,
-        "likes": 26,
-        "comments": 1,
+        "views": 294,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "unmomentactu",
+      "video_id": "7719887985730161959",
+      "url": "https://www.tiktok.com/@unmomentactu/video/7719887985730161959",
+      "detected_at": "2026-12-16T13:08:15+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 241,
+        "likes": 25,
+        "comments": 0,
         "shares": 0
       }
     }
