@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "zopinfo",
-      "video_id": "7720141296374959393",
-      "url": "https://www.tiktok.com/@zopinfo/video/7720141296374959393",
-      "detected_at": "2026-12-17T05:31:32+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 2139,
-        "likes": 55,
-        "comments": 3,
-        "shares": 14
-      }
-    },
-    {
-      "handle": "journalfrancetv",
-      "video_id": "7720141445566352679",
-      "url": "https://www.tiktok.com/@journalfrancetv/video/7720141445566352679",
-      "detected_at": "2026-12-17T05:32:10+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 33725,
-        "likes": 765,
-        "comments": 20,
-        "shares": 761
-      }
-    },
-    {
       "handle": "neratepaslinfo",
       "video_id": "7720143179961404705",
       "url": "https://www.tiktok.com/@neratepaslinfo/video/7720143179961404705",
@@ -397,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 421,
-        "likes": 15,
-        "comments": 1,
-        "shares": 5
+        "views": 4901,
+        "likes": 81,
+        "comments": 3,
+        "shares": 44
       }
     },
     {
@@ -549,7 +497,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,8 +509,8 @@
         }
       ],
       "last_stats": {
-        "views": 76,
-        "likes": 3,
+        "views": 162,
+        "likes": 4,
         "comments": 0,
         "shares": 1
       }
