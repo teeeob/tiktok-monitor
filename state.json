@@ -50,7 +50,7 @@
     "langlecurieux": "7720697086747872534",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7720644409204739361",
+    "journalfrancetv": "7720723764681444641",
     "ora_418": "7708413510144871712",
     "actufrance36": "7720679646664084775",
     "france24infos": "7720371301432528161",
@@ -423,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 667,
-        "likes": 19,
+        "views": 1310,
+        "likes": 31,
         "comments": 1,
-        "shares": 2
+        "shares": 3
       }
     },
     {
@@ -449,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 15495,
-        "likes": 249,
-        "comments": 7,
-        "shares": 31
+        "views": 120442,
+        "likes": 2380,
+        "comments": 40,
+        "shares": 567
       }
     },
     {
@@ -501,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 227,
-        "likes": 15,
-        "comments": 1,
-        "shares": 3
+        "views": 1964,
+        "likes": 21,
+        "comments": 3,
+        "shares": 6
       }
     },
     {
@@ -653,7 +653,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,9 +665,9 @@
         }
       ],
       "last_stats": {
-        "views": 91,
-        "likes": 5,
-        "comments": 0,
+        "views": 146,
+        "likes": 8,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -679,7 +679,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -691,8 +691,8 @@
         }
       ],
       "last_stats": {
-        "views": 3,
-        "likes": 1,
+        "views": 201,
+        "likes": 5,
         "comments": 0,
         "shares": 0
       }
@@ -731,7 +731,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -743,10 +743,10 @@
         }
       ],
       "last_stats": {
-        "views": 1613,
-        "likes": 19,
-        "comments": 4,
-        "shares": 0
+        "views": 9298,
+        "likes": 93,
+        "comments": 8,
+        "shares": 16
       }
     },
     {
@@ -783,7 +783,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -795,10 +795,10 @@
         }
       ],
       "last_stats": {
-        "views": 114,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
+        "views": 167,
+        "likes": 6,
+        "comments": 1,
+        "shares": 2
       }
     },
     {
@@ -877,6 +877,32 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7720723764681444641",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7720723764681444641",
+      "detected_at": "2026-12-18T19:11:35+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 467,
+        "likes": 18,
+        "comments": 1,
+        "shares": 5
       }
     }
   ]
