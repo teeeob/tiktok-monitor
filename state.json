@@ -152,7 +152,7 @@
     "minutepeople.fr": "7720034937293917479",
     "lemondeact": "7718384500308200743",
     "actuplus_info": "7720192293235428641",
-    "leradar.fr33": "7720514202351308065",
+    "leradar.fr33": "7720524298544270631",
     "lepointactuu": "7704694550404566305",
     "logikinfo": "7696790052050881814",
     "faits.divers.fr5": "7720339454874914081",
@@ -177,7 +177,7 @@
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
     "linfo24h00": "7709465861785947425",
-    "flashinfosoff": "7719861104721005857",
+    "flashinfosoff": "7720520508634189089",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7720348242499652897",
     "actufrance70": "7712923967400496423",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "kat_info",
-      "video_id": "7720445499354008865",
-      "url": "https://www.tiktok.com/@kat_info/video/7720445499354008865",
-      "detected_at": "2026-12-18T01:12:40+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 261,
-        "likes": 4,
-        "comments": 0,
-        "shares": 1
-      }
-    },
     {
       "handle": "kat_info",
       "video_id": "7720473930481339681",
@@ -305,6 +279,58 @@
         "likes": 16,
         "comments": 2,
         "shares": 2
+      }
+    },
+    {
+      "handle": "leradar.fr33",
+      "video_id": "7720524298544270631",
+      "url": "https://www.tiktok.com/@leradar.fr33/video/7720524298544270631",
+      "detected_at": "2026-12-18T06:17:55+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 176,
+        "likes": 4,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "flashinfosoff",
+      "video_id": "7720520508634189089",
+      "url": "https://www.tiktok.com/@flashinfosoff/video/7720520508634189089",
+      "detected_at": "2026-12-18T06:03:16+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1790,
+        "likes": 45,
+        "comments": 2,
+        "shares": 20
       }
     }
   ]
