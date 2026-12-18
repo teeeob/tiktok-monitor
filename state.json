@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "francemonde1",
-      "video_id": "7720382733813419297",
-      "url": "https://www.tiktok.com/@francemonde1/video/7720382733813419297",
-      "detected_at": "2026-12-17T21:08:10+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1249,
-        "likes": 20,
-        "comments": 0,
-        "shares": 23
-      }
-    },
-    {
-      "handle": "faisdivers.fr",
-      "video_id": "7720382586719276327",
-      "url": "https://www.tiktok.com/@faisdivers.fr/video/7720382586719276327",
-      "detected_at": "2026-12-17T21:07:35+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 712,
-        "likes": 22,
-        "comments": 5,
-        "shares": 0
-      }
-    },
-    {
       "handle": "france24actu",
       "video_id": "7720393746440850721",
       "url": "https://www.tiktok.com/@france24actu/video/7720393746440850721",
@@ -367,7 +315,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 101,
-        "likes": 2,
+        "views": 261,
+        "likes": 4,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     }
   ]
