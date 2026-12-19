@@ -45,7 +45,7 @@
     "contrelaguerre": "7720755309010029857",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7720760929385827606",
-    "actuenbref.tv": "7720608208330444071",
+    "actuenbref.tv": "7721028704524160295",
     "actuexpressfr0": "7696897356272258337",
     "langlecurieux": "7720780325319757078",
     "actualoff_fr": "7669692052082265377",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actufiles.fr",
-      "video_id": "7720947026065624353",
-      "url": "https://www.tiktok.com/@actufiles.fr/video/7720947026065624353",
-      "detected_at": "2026-12-19T09:37:56+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 5604,
-        "likes": 119,
-        "comments": 13,
-        "shares": 3
-      }
-    },
     {
       "handle": "journalfrancetv",
       "video_id": "7720963251198037281",
@@ -397,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 341,
-        "likes": 5,
-        "comments": 1,
-        "shares": 2
+        "views": 897,
+        "likes": 9,
+        "comments": 2,
+        "shares": 7
       }
     },
     {
@@ -423,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 3947,
-        "likes": 62,
-        "comments": 3,
-        "shares": 41
+        "views": 8448,
+        "likes": 179,
+        "comments": 4,
+        "shares": 142
       }
     },
     {
@@ -497,7 +471,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -509,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 62,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 581,
+        "likes": 9,
+        "comments": 1,
+        "shares": 2
       }
     },
     {
@@ -523,7 +497,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 144,
-        "likes": 5,
+        "views": 1152,
+        "likes": 25,
         "comments": 0,
-        "shares": 2
+        "shares": 15
       }
     },
     {
@@ -590,6 +564,32 @@
         "views": 216,
         "likes": 5,
         "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actuenbref.tv",
+      "video_id": "7721028704524160295",
+      "url": "https://www.tiktok.com/@actuenbref.tv/video/7721028704524160295",
+      "detected_at": "2026-12-19T14:54:55+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 68,
+        "likes": 4,
+        "comments": 0,
         "shares": 0
       }
     }
