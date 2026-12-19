@@ -50,7 +50,7 @@
     "langlecurieux": "7720780325319757078",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7720963251198037281",
+    "journalfrancetv": "7721005319471648039",
     "ora_418": "7708413510144871712",
     "actufrance36": "7720965608988249377",
     "france24infos": "7720735442856922407",
@@ -91,7 +91,7 @@
     "_alertesinfos_": "7548877178239192342",
     "actubrutefr": "7625713560387177750",
     "actualits.du.jour58": "7653476439332834593",
-    "acturium": "7720940359869566241",
+    "acturium": "7721001217568083233",
     "lecoin.info": "7637653352595131670",
     "actufrance.tv": "7717385889277693223",
     "le.journalrapide": "7639787351190834465",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actud5",
-      "video_id": "7720929125094968615",
-      "url": "https://www.tiktok.com/@actud5/video/7720929125094968615",
-      "detected_at": "2026-12-19T08:28:29+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 642,
-        "likes": 26,
-        "comments": 1,
-        "shares": 4
-      }
-    },
     {
       "handle": "zopinfo",
       "video_id": "7720934108364279073",
@@ -565,6 +539,58 @@
         "likes": 62,
         "comments": 3,
         "shares": 41
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7721005319471648039",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7721005319471648039",
+      "detected_at": "2026-12-19T13:24:16+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 10,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "acturium",
+      "video_id": "7721001217568083233",
+      "url": "https://www.tiktok.com/@acturium/video/7721001217568083233",
+      "detected_at": "2026-12-19T13:08:04+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 288,
+        "likes": 22,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
