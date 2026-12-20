@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7721343660209507623",
+    "zopinfo": "7721433410530577697",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7721338607344176423",
     "actuchrono60": "7720713589883014433",
@@ -50,7 +50,7 @@
     "langlecurieux": "7721339732831194371",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7721350744909090081",
+    "journalfrancetv": "7721433036763499815",
     "ora_418": "7708413510144871712",
     "actufrance36": "7721425546214755623",
     "france24infos": "7720735442856922407",
@@ -137,7 +137,7 @@
     "dernierenouvelle": "7720253496263593255",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7721350409125776673",
+    "neratepaslinfo": "7721433230439697697",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7718808144851340577",
@@ -445,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 51,
-        "likes": 1,
-        "comments": 0,
-        "shares": 2
+        "views": 5906,
+        "likes": 44,
+        "comments": 3,
+        "shares": 17
       }
     },
     {
@@ -471,7 +471,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 21,
-        "likes": 1,
+        "views": 526,
+        "likes": 13,
         "comments": 1,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -523,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,8 +535,8 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 481,
+        "likes": 15,
         "comments": 0,
         "shares": 0
       }
@@ -591,6 +591,84 @@
         "likes": 7,
         "comments": 2,
         "shares": 29
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7721433410530577697",
+      "url": "https://www.tiktok.com/@zopinfo/video/7721433410530577697",
+      "detected_at": "2026-12-20T17:05:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 341,
+        "likes": 10,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7721433036763499815",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7721433036763499815",
+      "detected_at": "2026-12-20T17:03:52+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1040,
+        "likes": 15,
+        "comments": 0,
+        "shares": 2
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7721433230439697697",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7721433230439697697",
+      "detected_at": "2026-12-20T17:04:42+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 11,
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
