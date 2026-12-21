@@ -165,7 +165,7 @@
     "askyp.fr_": "7712649214509010198",
     "ella.nadadora": "7698066171408452897",
     "oeil2.fr": "7700257288120225057",
-    "flashactufr1": "7721407473633987862",
+    "flashactufr1": "7721893852096793878",
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
     "parallaxeactu": "7721792606010707233",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "francemonde1",
-      "video_id": "7721816816405712167",
-      "url": "https://www.tiktok.com/@francemonde1/video/7721816816405712167",
-      "detected_at": "2026-12-21T17:53:07+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 5273,
-        "likes": 74,
-        "comments": 8,
-        "shares": 62
-      }
-    },
     {
       "handle": "actudivers.fr",
       "video_id": "7721823987977751841",
@@ -549,6 +523,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 116,
+        "likes": 1,
+        "comments": 3,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "flashactufr1",
+      "video_id": "7721893852096793878",
+      "url": "https://www.tiktok.com/@flashactufr1/video/7721893852096793878",
+      "detected_at": "2026-12-21T22:52:01+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -561,9 +561,9 @@
         }
       ],
       "last_stats": {
-        "views": 35,
-        "likes": 1,
-        "comments": 1,
+        "views": 14,
+        "likes": 0,
+        "comments": 0,
         "shares": 0
       }
     }
