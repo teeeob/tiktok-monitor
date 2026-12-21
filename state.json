@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "leradar_actu",
-      "video_id": "7721496668901788961",
-      "url": "https://www.tiktok.com/@leradar_actu/video/7721496668901788961",
-      "detected_at": "2026-12-20T21:10:53+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 8518,
-        "likes": 397,
-        "comments": 73,
-        "shares": 48
-      }
-    },
-    {
       "handle": "lejournal.actu",
       "video_id": "7721506934616067350",
       "url": "https://www.tiktok.com/@lejournal.actu/video/7721506934616067350",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 187,
-        "likes": 5,
+        "views": 277,
+        "likes": 8,
         "comments": 0,
         "shares": 0
       }
