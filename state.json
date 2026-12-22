@@ -168,9 +168,9 @@
     "flashactufr1": "7721904918793178390",
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
-    "parallaxeactu": "7721792606010707233",
+    "parallaxeactu": "7721755240436895015",
     "franceinfo43": "7721154730981854486",
-    "lejournaldefrance": "7721918585769037089",
+    "lejournaldefrance": "7722220219132857633",
     "france.horizon": "7721853209844747559",
     "france24actu": "7721834395207781665",
     "francemonde1": "7721816816405712167",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actu_minute_info",
-      "video_id": "7722139322291326247",
-      "url": "https://www.tiktok.com/@actu_minute_info/video/7722139322291326247",
-      "detected_at": "2026-12-22T14:44:37+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 13474,
-        "likes": 136,
-        "comments": 10,
-        "shares": 167
-      }
-    },
     {
       "handle": "franceactu24f",
       "video_id": "7722155972105342247",
@@ -565,6 +539,32 @@
         "likes": 4,
         "comments": 1,
         "shares": 20
+      }
+    },
+    {
+      "handle": "lejournaldefrance",
+      "video_id": "7722220219132857633",
+      "url": "https://www.tiktok.com/@lejournaldefrance/video/7722220219132857633",
+      "detected_at": "2026-12-22T19:58:33+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 15,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
