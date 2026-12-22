@@ -100,7 +100,7 @@
     "la.france.avenir2026": "7635227515635731734",
     "laminuteactu.tv": "7643465349840538912",
     "oeil_global_news": "7716366327774006567",
-    "unmomentactu": "7721721206394686753",
+    "unmomentactu": "7722207351851306273",
     "franceecho": "7715566461384707361",
     "franceavifactu": "7655787451516079392",
     "adrenatv.france": "7634530119930973442",
@@ -177,7 +177,7 @@
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
     "linfo24h00": "7721341062127701281",
-    "flashinfosoff": "7722159275522510119",
+    "flashinfosoff": "7722212195177631015",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7720657975739764001",
     "actufrance70": "7721747089985735975",
@@ -293,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 802,
-        "likes": 28,
-        "comments": 0,
-        "shares": 5
+        "views": 5284,
+        "likes": 121,
+        "comments": 5,
+        "shares": 98
       }
     },
     {
@@ -319,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 1364,
-        "likes": 33,
-        "comments": 2,
-        "shares": 2
+        "views": 4948,
+        "likes": 89,
+        "comments": 4,
+        "shares": 9
       }
     },
     {
@@ -445,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 109,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0
+        "views": 2275,
+        "likes": 22,
+        "comments": 1,
+        "shares": 6
       }
     },
     {
@@ -471,7 +471,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 144,
-        "likes": 21,
-        "comments": 3,
-        "shares": 0
+        "views": 1069,
+        "likes": 61,
+        "comments": 4,
+        "shares": 1
       }
     },
     {
@@ -494,6 +494,32 @@
       "video_id": "7722191320701242663",
       "url": "https://www.tiktok.com/@buzzalerte/video/7722191320701242663",
       "detected_at": "2026-12-22T18:06:30+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 170,
+        "likes": 9,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "unmomentactu",
+      "video_id": "7722207351851306273",
+      "url": "https://www.tiktok.com/@unmomentactu/video/7722207351851306273",
+      "detected_at": "2026-12-22T19:08:40+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -509,10 +535,36 @@
         }
       ],
       "last_stats": {
-        "views": 103,
-        "likes": 8,
+        "views": 183,
+        "likes": 15,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "flashinfosoff",
+      "video_id": "7722212195177631015",
+      "url": "https://www.tiktok.com/@flashinfosoff/video/7722212195177631015",
+      "detected_at": "2026-12-22T19:27:26+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 56,
+        "likes": 4,
         "comments": 1,
-        "shares": 1
+        "shares": 20
       }
     }
   ]
