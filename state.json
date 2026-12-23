@@ -65,7 +65,7 @@
     "franceendirect1": "7700287140776676641",
     "h.o.b15": "7715107510612479265",
     "info247fr": "7681230734899694880",
-    "breaking3": "7721756906259254561",
+    "breaking3": "7722408109662063911",
     "enbref33": "7667628668490894624",
     "infofrance.24": "7702159866802097440",
     "info20fr": "7722053915864304935",
@@ -315,7 +315,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -327,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 592,
+        "likes": 14,
+        "comments": 2,
+        "shares": 1
       }
     },
     {
@@ -355,6 +355,32 @@
       "last_stats": {
         "views": 67,
         "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "breaking3",
+      "video_id": "7722408109662063911",
+      "url": "https://www.tiktok.com/@breaking3/video/7722408109662063911",
+      "detected_at": "2026-12-23T08:07:42+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 85,
+        "likes": 9,
         "comments": 0,
         "shares": 0
       }
