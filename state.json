@@ -185,7 +185,7 @@
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7717395356065025319",
-    "actualitedecryptee": "7722524168838778145",
+    "actualitedecryptee": "7722596125126970657",
     "leradar_actu": "7722230779866090785",
     "l_information": "7717283423559175457",
     "actudirectt": "7717419758261390625",
@@ -449,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 229,
-        "likes": 2,
-        "comments": 0,
-        "shares": 2
+        "views": 6485,
+        "likes": 70,
+        "comments": 5,
+        "shares": 133
       }
     },
     {
@@ -575,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,9 +587,9 @@
         }
       ],
       "last_stats": {
-        "views": 174,
-        "likes": 20,
-        "comments": 0,
+        "views": 427,
+        "likes": 32,
+        "comments": 1,
         "shares": 1
       }
     },
@@ -627,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,8 +639,8 @@
         }
       ],
       "last_stats": {
-        "views": 94,
-        "likes": 1,
+        "views": 169,
+        "likes": 4,
         "comments": 1,
         "shares": 3
       }
@@ -797,6 +797,32 @@
       "last_stats": {
         "views": 258,
         "likes": 17,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualitedecryptee",
+      "video_id": "7722596125126970657",
+      "url": "https://www.tiktok.com/@actualitedecryptee/video/7722596125126970657",
+      "detected_at": "2026-12-23T20:17:12+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
