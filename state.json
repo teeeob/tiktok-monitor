@@ -179,7 +179,7 @@
     "linfo24h00": "7721341062127701281",
     "flashinfosoff": "7722212195177631015",
     "actupasnet": "7717340662227586337",
-    "actualiflash": "7720657975739764001",
+    "actualiflash": "7722492451197422881",
     "actufrance70": "7721747089985735975",
     "faisdivers.fr": "7720382586719276327",
     "lefil.info": "7708471861562117398",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "journalfrancetv",
-      "video_id": "7722422991925054759",
-      "url": "https://www.tiktok.com/@journalfrancetv/video/7722422991925054759",
-      "detected_at": "2026-12-23T09:05:27+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 9880,
-        "likes": 272,
-        "comments": 8,
-        "shares": 116
-      }
-    },
     {
       "handle": "actud5",
       "video_id": "7722433978380160289",
@@ -423,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -575,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 23,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
+        "views": 6839,
+        "likes": 57,
+        "comments": 3,
+        "shares": 23
       }
     },
     {
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,8 +587,8 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
+        "views": 119,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       }
@@ -669,6 +643,32 @@
         "likes": 6,
         "comments": 0,
         "shares": 1
+      }
+    },
+    {
+      "handle": "actualiflash",
+      "video_id": "7722492451197422881",
+      "url": "https://www.tiktok.com/@actualiflash/video/7722492451197422881",
+      "detected_at": "2026-12-23T13:35:00+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 99,
+        "likes": 12,
+        "comments": 0,
+        "shares": 6
       }
     }
   ]
