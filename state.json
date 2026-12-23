@@ -171,7 +171,7 @@
     "parallaxeactu": "7721755240436895015",
     "franceinfo43": "7721154730981854486",
     "lejournaldefrance": "7722220219132857633",
-    "france.horizon": "7721853209844747559",
+    "france.horizon": "7722306851752201505",
     "france24actu": "7722294768302165281",
     "francemonde1": "7721816816405712167",
     "decouverteschoc": "7683917464182344992",
@@ -203,84 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "leradar_actu",
-      "video_id": "7722230779866090785",
-      "url": "https://www.tiktok.com/@leradar_actu/video/7722230779866090785",
-      "detected_at": "2026-12-22T20:39:34+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1138,
-        "likes": 12,
-        "comments": 0,
-        "shares": 1
-      }
-    },
-    {
-      "handle": "lejournal.actu",
-      "video_id": "7722234135040838934",
-      "url": "https://www.tiktok.com/@lejournal.actu/video/7722234135040838934",
-      "detected_at": "2026-12-22T20:55:01+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 42621,
-        "likes": 1416,
-        "comments": 23,
-        "shares": 83
-      }
-    },
-    {
-      "handle": "actuone.tv1",
-      "video_id": "7722235411338136854",
-      "url": "https://www.tiktok.com/@actuone.tv1/video/7722235411338136854",
-      "detected_at": "2026-12-22T21:00:10+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4356,
-        "likes": 63,
-        "comments": 2,
-        "shares": 2
-      }
-    },
     {
       "handle": "contrelaguerre",
       "video_id": "7722251576298982689",
@@ -393,6 +315,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 168,
+        "likes": 9,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "france.horizon",
+      "video_id": "7722306851752201505",
+      "url": "https://www.tiktok.com/@france.horizon/video/7722306851752201505",
+      "detected_at": "2026-12-23T01:34:48+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -405,8 +353,8 @@
         }
       ],
       "last_stats": {
-        "views": 46,
-        "likes": 2,
+        "views": 69,
+        "likes": 7,
         "comments": 0,
         "shares": 0
       }
