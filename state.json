@@ -50,7 +50,7 @@
     "langlecurieux": "7721803409212607746",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7722160532870008097",
+    "journalfrancetv": "7722422991925054759",
     "ora_418": "7708413510144871712",
     "actufrance36": "7722244289421511969",
     "france24infos": "7722178595933687079",
@@ -341,6 +341,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 145,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7722422991925054759",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7722422991925054759",
+      "detected_at": "2026-12-23T09:05:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 85,
-        "likes": 9,
-        "comments": 0,
-        "shares": 0
+        "views": 1223,
+        "likes": 35,
+        "comments": 3,
+        "shares": 7
       }
     }
   ]
