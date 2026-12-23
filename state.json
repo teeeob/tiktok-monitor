@@ -22,7 +22,7 @@
     "journalsudouest": "7700658436958178592",
     "zopinfo": "7722398651523403047",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7722471367584615719",
+    "actualitetiktok61": "7722499802516311329",
     "actuchrono60": "7720713589883014433",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -601,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +613,10 @@
         }
       ],
       "last_stats": {
-        "views": 194,
-        "likes": 6,
-        "comments": 1,
-        "shares": 0
+        "views": 5398,
+        "likes": 56,
+        "comments": 7,
+        "shares": 36
       }
     },
     {
@@ -627,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,10 +639,10 @@
         }
       ],
       "last_stats": {
-        "views": 193,
-        "likes": 6,
-        "comments": 0,
-        "shares": 1
+        "views": 3814,
+        "likes": 73,
+        "comments": 1,
+        "shares": 7
       }
     },
     {
@@ -650,6 +650,32 @@
       "video_id": "7722492451197422881",
       "url": "https://www.tiktok.com/@actualiflash/video/7722492451197422881",
       "detected_at": "2026-12-23T13:35:00+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 148,
+        "likes": 18,
+        "comments": 1,
+        "shares": 6
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7722499802516311329",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7722499802516311329",
+      "detected_at": "2026-12-23T14:03:29+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -665,10 +691,10 @@
         }
       ],
       "last_stats": {
-        "views": 99,
-        "likes": 12,
+        "views": 209,
+        "likes": 10,
         "comments": 0,
-        "shares": 6
+        "shares": 1
       }
     }
   ]
