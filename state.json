@@ -22,7 +22,7 @@
     "journalsudouest": "7700658436958178592",
     "zopinfo": "7722398651523403047",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7722529112014769447",
+    "actualitetiktok61": "7722536339861818663",
     "actuchrono60": "7720713589883014433",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -91,7 +91,7 @@
     "_alertesinfos_": "7548877178239192342",
     "actubrutefr": "7625713560387177750",
     "actualits.du.jour58": "7653476439332834593",
-    "acturium": "7722488928934169889",
+    "acturium": "7722537108153437479",
     "lecoin.info": "7637653352595131670",
     "actufrance.tv": "7717385889277693223",
     "le.journalrapide": "7639787351190834465",
@@ -169,7 +169,7 @@
     "robactt": "7712146827532864807",
     "adnrfr": "7713083863559441697",
     "parallaxeactu": "7721755240436895015",
-    "franceinfo43": "7721154730981854486",
+    "franceinfo43": "7722533554260806945",
     "lejournaldefrance": "7722484612521381153",
     "france.horizon": "7722306851752201505",
     "france24actu": "7722294768302165281",
@@ -371,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,7 +379,7 @@
         }
       ],
       "last_stats": {
-        "views": 119,
+        "views": 185,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -397,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 5398,
-        "likes": 56,
-        "comments": 7,
-        "shares": 36
+        "views": 20114,
+        "likes": 452,
+        "comments": 15,
+        "shares": 535
       }
     },
     {
@@ -423,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 3814,
-        "likes": 73,
-        "comments": 1,
-        "shares": 7
+        "views": 13486,
+        "likes": 187,
+        "comments": 5,
+        "shares": 33
       }
     },
     {
@@ -575,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,8 +587,8 @@
         }
       ],
       "last_stats": {
-        "views": 161,
-        "likes": 6,
+        "views": 394,
+        "likes": 9,
         "comments": 0,
         "shares": 2
       }
@@ -617,6 +617,84 @@
         "likes": 49,
         "comments": 3,
         "shares": 52
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7722536339861818663",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7722536339861818663",
+      "detected_at": "2026-12-23T16:25:18+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 27,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "acturium",
+      "video_id": "7722537108153437479",
+      "url": "https://www.tiktok.com/@acturium/video/7722537108153437479",
+      "detected_at": "2026-12-23T16:28:05+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 39,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "franceinfo43",
+      "video_id": "7722533554260806945",
+      "url": "https://www.tiktok.com/@franceinfo43/video/7722533554260806945",
+      "detected_at": "2026-12-23T16:14:25+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1185,
+        "likes": 9,
+        "comments": 2,
+        "shares": 7
       }
     }
   ]
