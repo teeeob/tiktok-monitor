@@ -137,7 +137,7 @@
     "dernierenouvelle": "7720253496263593255",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7722591871511317799",
+    "neratepaslinfo": "7722833023212735783",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7718808144851340577",
@@ -170,7 +170,7 @@
     "adnrfr": "7713083863559441697",
     "parallaxeactu": "7721755240436895015",
     "franceinfo43": "7722533554260806945",
-    "lejournaldefrance": "7722484612521381153",
+    "lejournaldefrance": "7722837538599177511",
     "france.horizon": "7722306851752201505",
     "france24actu": "7722606788637379879",
     "francemonde1": "7722582909822962983",
@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "acturium",
-      "video_id": "7722758975527111969",
-      "url": "https://www.tiktok.com/@acturium/video/7722758975527111969",
-      "detected_at": "2026-12-24T06:49:05+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4043,
-        "likes": 66,
-        "comments": 10,
-        "shares": 20
-      }
-    },
-    {
-      "handle": "essiide",
-      "video_id": "7722761069558533415",
-      "url": "https://www.tiktok.com/@essiide/video/7722761069558533415",
-      "detected_at": "2026-12-24T06:57:20+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 991,
-        "likes": 63,
-        "comments": 3,
-        "shares": 1
-      }
-    },
-    {
       "handle": "lejournal.actu2",
       "video_id": "7722787994842811670",
       "url": "https://www.tiktok.com/@lejournal.actu2/video/7722787994842811670",
@@ -267,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -275,10 +223,10 @@
         }
       ],
       "last_stats": {
-        "views": 1885,
-        "likes": 43,
-        "comments": 4,
-        "shares": 7
+        "views": 8123,
+        "likes": 189,
+        "comments": 12,
+        "shares": 10
       }
     },
     {
@@ -341,6 +289,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1188,
+        "likes": 8,
+        "comments": 2,
+        "shares": 4
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7722833023212735783",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7722833023212735783",
+      "detected_at": "2026-12-24T11:36:30+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,9 +327,35 @@
         }
       ],
       "last_stats": {
-        "views": 101,
+        "views": 269,
+        "likes": 6,
+        "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "lejournaldefrance",
+      "video_id": "7722837538599177511",
+      "url": "https://www.tiktok.com/@lejournaldefrance/video/7722837538599177511",
+      "detected_at": "2026-12-24T11:54:01+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 22,
         "likes": 1,
-        "comments": 1,
+        "comments": 0,
         "shares": 0
       }
     }
