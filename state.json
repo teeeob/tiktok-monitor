@@ -177,7 +177,7 @@
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
     "linfo24h00": "7721341062127701281",
-    "flashinfosoff": "7722584896387992865",
+    "flashinfosoff": "7722813898490940705",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7722492451197422881",
     "actufrance70": "7721747089985735975",
@@ -341,6 +341,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 1379,
+        "likes": 36,
+        "comments": 4,
+        "shares": 13
+      }
+    },
+    {
+      "handle": "flashinfosoff",
+      "video_id": "7722813898490940705",
+      "url": "https://www.tiktok.com/@flashinfosoff/video/7722813898490940705",
+      "detected_at": "2026-12-24T10:22:16+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 454,
-        "likes": 24,
-        "comments": 2,
-        "shares": 6
+        "views": 121,
+        "likes": 14,
+        "comments": 3,
+        "shares": 37
       }
     }
   ]
