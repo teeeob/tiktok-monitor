@@ -44,13 +44,13 @@
     "509stories": "7711543395306573089",
     "contrelaguerre": "7722555952053931303",
     "actubrute_fr": "7697625816531766561",
-    "actuone.tv1": "7722235411338136854",
+    "actuone.tv1": "7722841617601793302",
     "actuenbref.tv": "7722224932763028775",
     "actuexpressfr0": "7696897356272258337",
     "langlecurieux": "7722643172588784918",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7722582579848793383",
+    "journalfrancetv": "7722844456680017191",
     "ora_418": "7708413510144871712",
     "actufrance36": "7722603310590512423",
     "france24infos": "7722585653627604257",
@@ -241,7 +241,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -249,10 +249,10 @@
         }
       ],
       "last_stats": {
-        "views": 1379,
-        "likes": 36,
-        "comments": 4,
-        "shares": 13
+        "views": 92078,
+        "likes": 1453,
+        "comments": 125,
+        "shares": 1088
       }
     },
     {
@@ -356,6 +356,58 @@
         "views": 22,
         "likes": 1,
         "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actuone.tv1",
+      "video_id": "7722841617601793302",
+      "url": "https://www.tiktok.com/@actuone.tv1/video/7722841617601793302",
+      "detected_at": "2026-12-24T12:10:37+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 365,
+        "likes": 23,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7722844456680017191",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7722844456680017191",
+      "detected_at": "2026-12-24T12:20:53+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 157,
+        "likes": 4,
+        "comments": 1,
         "shares": 0
       }
     }
