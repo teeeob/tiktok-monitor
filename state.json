@@ -152,7 +152,7 @@
     "minutepeople.fr": "7720675625509342503",
     "lemondeact": "7718384500308200743",
     "actuplus_info": "7721097616490106151",
-    "leradar.fr33": "7722822566095637799",
+    "leradar.fr33": "7722878559240359201",
     "lepointactuu": "7704694550404566305",
     "logikinfo": "7696790052050881814",
     "faits.divers.fr5": "7722745715788746023",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "en.bref_",
-      "video_id": "7722801389734235425",
-      "url": "https://www.tiktok.com/@en.bref_/video/7722801389734235425",
-      "detected_at": "2026-12-24T09:33:46+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 92078,
-        "likes": 1453,
-        "comments": 125,
-        "shares": 1088
-      }
-    },
     {
       "handle": "flashinfosoff",
       "video_id": "7722813898490940705",
@@ -549,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 99,
-        "likes": 4,
+        "views": 1294,
+        "likes": 20,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -572,6 +546,32 @@
       "video_id": "7722863092975160615",
       "url": "https://www.tiktok.com/@journalfrancetv/video/7722863092975160615",
       "detected_at": "2026-12-24T13:33:10+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 6210,
+        "likes": 85,
+        "comments": 4,
+        "shares": 47
+      }
+    },
+    {
+      "handle": "leradar.fr33",
+      "video_id": "7722878559240359201",
+      "url": "https://www.tiktok.com/@leradar.fr33/video/7722878559240359201",
+      "detected_at": "2026-12-24T14:33:12+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -587,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 991,
-        "likes": 26,
+        "views": 0,
+        "likes": 0,
         "comments": 0,
-        "shares": 7
+        "shares": 0
       }
     }
   ]
