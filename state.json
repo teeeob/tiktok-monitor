@@ -69,7 +69,7 @@
     "enbref33": "7667628668490894624",
     "infofrance.24": "7702159866802097440",
     "info20fr": "7722522796617698599",
-    "kat_info": "7722700308664651041",
+    "kat_info": "7723086797881773351",
     "pandadunet": "7665356751616609568",
     "actufrance_33": "7722039008934595879",
     "actu.le.fran843": "7655044164291169568",
@@ -202,5 +202,32 @@
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
-  "pending": []
+  "pending": [
+    {
+      "handle": "kat_info",
+      "video_id": "7723086797881773351",
+      "url": "https://www.tiktok.com/@kat_info/video/7723086797881773351",
+      "detected_at": "2026-12-25T04:01:48+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 140,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ]
 }
