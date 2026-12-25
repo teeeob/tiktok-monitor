@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "mediaflix",
-      "video_id": "7722958897501326631",
-      "url": "https://www.tiktok.com/@mediaflix/video/7722958897501326631",
-      "detected_at": "2026-12-24T19:44:56+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 8601,
-        "likes": 113,
-        "comments": 17,
-        "shares": 24
-      }
-    },
-    {
       "handle": "francemonde1",
       "video_id": "7722977992632323367",
       "url": "https://www.tiktok.com/@francemonde1/video/7722977992632323367",
@@ -293,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 495,
-        "likes": 12,
+        "views": 1110,
+        "likes": 16,
         "comments": 1,
-        "shares": 5
+        "shares": 15
       }
     }
   ]
