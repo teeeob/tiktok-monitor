@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7723349986167065889",
+    "zopinfo": "7723369861933452583",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7723294302683647271",
     "actuchrono60": "7720713589883014433",
@@ -42,7 +42,7 @@
     "lejournal.actu2": "7722787994842811670",
     "en.bref_": "7722801389734235425",
     "509stories": "7711543395306573089",
-    "contrelaguerre": "7722955699164073249",
+    "contrelaguerre": "7723369822964256033",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7722841617601793302",
     "actuenbref.tv": "7722224932763028775",
@@ -203,84 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actualitetiktok61",
-      "video_id": "7723294302683647271",
-      "url": "https://www.tiktok.com/@actualitetiktok61/video/7723294302683647271",
-      "detected_at": "2026-12-25T17:26:31+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 546,
-        "likes": 14,
-        "comments": 0,
-        "shares": 2
-      }
-    },
-    {
-      "handle": "mediaflix",
-      "video_id": "7723290238566534439",
-      "url": "https://www.tiktok.com/@mediaflix/video/7723290238566534439",
-      "detected_at": "2026-12-25T17:10:44+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 17421,
-        "likes": 232,
-        "comments": 10,
-        "shares": 167
-      }
-    },
-    {
-      "handle": "france24infos",
-      "video_id": "7723291671315680545",
-      "url": "https://www.tiktok.com/@france24infos/video/7723291671315680545",
-      "detected_at": "2026-12-25T17:16:16+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 41756,
-        "likes": 342,
-        "comments": 34,
-        "shares": 436
-      }
-    },
     {
       "handle": "remi4max",
       "video_id": "7723298922667527463",
@@ -445,6 +367,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 638,
+        "likes": 18,
+        "comments": 3,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7723369861933452583",
+      "url": "https://www.tiktok.com/@zopinfo/video/7723369861933452583",
+      "detected_at": "2026-12-25T22:19:44+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -457,10 +405,36 @@
         }
       ],
       "last_stats": {
-        "views": 318,
-        "likes": 12,
-        "comments": 1,
-        "shares": 1
+        "views": 79,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "contrelaguerre",
+      "video_id": "7723369822964256033",
+      "url": "https://www.tiktok.com/@contrelaguerre/video/7723369822964256033",
+      "detected_at": "2026-12-25T22:19:34+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 86,
+        "likes": 4,
+        "comments": 0,
+        "shares": 6
       }
     }
   ]
