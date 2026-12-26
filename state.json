@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7723485552959442209",
+    "zopinfo": "7723540123228392737",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7723294302683647271",
     "actuchrono60": "7720713589883014433",
@@ -129,7 +129,7 @@
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
     "remi4max": "7723298922667527463",
-    "actud5": "7722849698507197729",
+    "actud5": "7723541592740597031",
     "lenaentdeckt_": "7687587330466630945",
     "hostileactu": "7685072274961059104",
     "actuexpress01": "7695748417334578465",
@@ -289,6 +289,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 629,
+        "likes": 20,
+        "comments": 2,
+        "shares": 3
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7723540123228392737",
+      "url": "https://www.tiktok.com/@zopinfo/video/7723540123228392737",
+      "detected_at": "2026-12-26T09:20:32+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -301,10 +327,36 @@
         }
       ],
       "last_stats": {
-        "views": 99,
-        "likes": 10,
-        "comments": 1,
-        "shares": 1
+        "views": 135,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actud5",
+      "video_id": "7723541592740597031",
+      "url": "https://www.tiktok.com/@actud5/video/7723541592740597031",
+      "detected_at": "2026-12-26T09:26:16+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 41,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
