@@ -185,7 +185,7 @@
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7717395356065025319",
-    "actualitedecryptee": "7722596125126970657",
+    "actualitedecryptee": "7723617968315206945",
     "leradar_actu": "7722612833187400993",
     "l_information": "7717283423559175457",
     "actudirectt": "7722214115023801639",
@@ -203,58 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "zopinfo",
-      "video_id": "7723540123228392737",
-      "url": "https://www.tiktok.com/@zopinfo/video/7723540123228392737",
-      "detected_at": "2026-12-26T09:20:32+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 9858,
-        "likes": 308,
-        "comments": 8,
-        "shares": 215
-      }
-    },
-    {
-      "handle": "actud5",
-      "video_id": "7723541592740597031",
-      "url": "https://www.tiktok.com/@actud5/video/7723541592740597031",
-      "detected_at": "2026-12-26T09:26:16+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 644,
-        "likes": 26,
-        "comments": 2,
-        "shares": 7
-      }
-    },
     {
       "handle": "acturium",
       "video_id": "7723549065992015143",
@@ -345,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -353,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 340802,
-        "likes": 12589,
-        "comments": 320,
-        "shares": 2380
+        "views": 934569,
+        "likes": 45709,
+        "comments": 862,
+        "shares": 6744
       }
     },
     {
@@ -371,7 +319,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 3740,
-        "likes": 60,
-        "comments": 3,
-        "shares": 9
+        "views": 83936,
+        "likes": 2164,
+        "comments": 121,
+        "shares": 722
       }
     },
     {
@@ -549,7 +497,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 27,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
+        "views": 4685,
+        "likes": 84,
+        "comments": 3,
+        "shares": 19
       }
     },
     {
@@ -575,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -679,6 +627,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 148,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualitedecryptee",
+      "video_id": "7723617968315206945",
+      "url": "https://www.tiktok.com/@actualitedecryptee/video/7723617968315206945",
+      "detected_at": "2026-12-26T14:22:32+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -691,9 +665,9 @@
         }
       ],
       "last_stats": {
-        "views": 85,
-        "likes": 3,
-        "comments": 1,
+        "views": 67,
+        "likes": 5,
+        "comments": 2,
         "shares": 0
       }
     }
