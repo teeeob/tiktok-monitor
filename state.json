@@ -137,7 +137,7 @@
     "dernierenouvelle": "7720253496263593255",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7723688699002752289",
+    "neratepaslinfo": "7723933863797378337",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7718808144851340577",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "zopinfo",
-      "video_id": "7723855092591398177",
-      "url": "https://www.tiktok.com/@zopinfo/video/7723855092591398177",
-      "detected_at": "2026-12-27T05:43:13+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1239,
-        "likes": 37,
-        "comments": 1,
-        "shares": 4
-      }
-    },
     {
       "handle": "francedirectinfo",
       "video_id": "7723872044433050919",
@@ -341,6 +315,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 5924,
+        "likes": 104,
+        "comments": 5,
+        "shares": 41
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7723933863797378337",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7723933863797378337",
+      "detected_at": "2026-12-27T10:48:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 143,
-        "likes": 9,
-        "comments": 0,
-        "shares": 0
+        "views": 95,
+        "likes": 7,
+        "comments": 3,
+        "shares": 1
       }
     }
   ]
