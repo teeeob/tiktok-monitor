@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7724004021589134625",
+    "zopinfo": "7724056925251374369",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7724042812609580321",
     "actuchrono60": "7724008975737326887",
@@ -137,7 +137,7 @@
     "dernierenouvelle": "7720253496263593255",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7723933863797378337",
+    "neratepaslinfo": "7724055870459481377",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7718808144851340577",
@@ -185,7 +185,7 @@
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7717395356065025319",
-    "actualitedecryptee": "7723696318345923873",
+    "actualitedecryptee": "7724058667301096743",
     "leradar_actu": "7722612833187400993",
     "l_information": "7717283423559175457",
     "actudirectt": "7722214115023801639",
@@ -449,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 1590,
-        "likes": 19,
-        "comments": 1,
-        "shares": 0
+        "views": 3639,
+        "likes": 36,
+        "comments": 6,
+        "shares": 2
       }
     },
     {
@@ -475,7 +475,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,10 +483,10 @@
         }
       ],
       "last_stats": {
-        "views": 519,
-        "likes": 9,
-        "comments": 0,
-        "shares": 4
+        "views": 24470,
+        "likes": 94,
+        "comments": 16,
+        "shares": 10
       }
     },
     {
@@ -627,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,10 +639,10 @@
         }
       ],
       "last_stats": {
-        "views": 98,
-        "likes": 3,
-        "comments": 1,
-        "shares": 1
+        "views": 9233,
+        "likes": 83,
+        "comments": 8,
+        "shares": 19
       }
     },
     {
@@ -653,7 +653,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +665,10 @@
         }
       ],
       "last_stats": {
-        "views": 177,
-        "likes": 3,
-        "comments": 1,
-        "shares": 0
+        "views": 13189,
+        "likes": 78,
+        "comments": 2,
+        "shares": 28
       }
     },
     {
@@ -747,6 +747,84 @@
         "likes": 1,
         "comments": 0,
         "shares": 4
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7724056925251374369",
+      "url": "https://www.tiktok.com/@zopinfo/video/7724056925251374369",
+      "detected_at": "2026-12-27T18:45:54+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 104,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7724055870459481377",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7724055870459481377",
+      "detected_at": "2026-12-27T18:41:48+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 112,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actualitedecryptee",
+      "video_id": "7724058667301096743",
+      "url": "https://www.tiktok.com/@actualitedecryptee/video/7724058667301096743",
+      "detected_at": "2026-12-27T18:52:41+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 35,
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
       }
     }
   ]
