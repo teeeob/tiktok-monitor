@@ -50,7 +50,7 @@
     "langlecurieux": "7724310495074815254",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7724225663145725223",
+    "journalfrancetv": "7724404380652375329",
     "ora_418": "7708413510144871712",
     "actufrance36": "7724348443300351271",
     "france24infos": "7723717729366068513",
@@ -137,7 +137,7 @@
     "dernierenouvelle": "7720253496263593255",
     "actuoff_fr": "7695355452019789088",
     "vincent_tv2": "7699899978415623456",
-    "neratepaslinfo": "7724351509999226151",
+    "neratepaslinfo": "7724404654787906855",
     "cinemama.fr": "7702774453511408928",
     "actufrance14": "7692046706434772256",
     "lejournal_fr": "7718808144851340577",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "mediaflix",
-      "video_id": "7724325855769447713",
-      "url": "https://www.tiktok.com/@mediaflix/video/7724325855769447713",
-      "detected_at": "2026-12-28T12:09:29+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 2979,
-        "likes": 39,
-        "comments": 0,
-        "shares": 16
-      }
-    },
     {
       "handle": "franceactu24f",
       "video_id": "7724338724548513057",
@@ -371,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 3597,
-        "likes": 19,
-        "comments": 3,
-        "shares": 3
+        "views": 20416,
+        "likes": 79,
+        "comments": 10,
+        "shares": 22
       }
     },
     {
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 411,
-        "likes": 19,
-        "comments": 1,
-        "shares": 3
+        "views": 6358,
+        "likes": 149,
+        "comments": 16,
+        "shares": 29
       }
     },
     {
@@ -627,7 +601,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -639,10 +613,10 @@
         }
       ],
       "last_stats": {
-        "views": 71,
-        "likes": 4,
-        "comments": 0,
-        "shares": 1
+        "views": 446,
+        "likes": 28,
+        "comments": 2,
+        "shares": 13
       }
     },
     {
@@ -653,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,10 +639,10 @@
         }
       ],
       "last_stats": {
-        "views": 149,
-        "likes": 5,
-        "comments": 0,
-        "shares": 0
+        "views": 1739,
+        "likes": 37,
+        "comments": 1,
+        "shares": 2
       }
     },
     {
@@ -772,6 +746,58 @@
         "views": 349,
         "likes": 4,
         "comments": 3,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7724404380652375329",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7724404380652375329",
+      "detected_at": "2026-12-28T17:14:13+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 398,
+        "likes": 13,
+        "comments": 0,
+        "shares": 13
+      }
+    },
+    {
+      "handle": "neratepaslinfo",
+      "video_id": "7724404654787906855",
+      "url": "https://www.tiktok.com/@neratepaslinfo/video/7724404654787906855",
+      "detected_at": "2026-12-28T17:15:20+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 73,
+        "likes": 2,
+        "comments": 1,
         "shares": 0
       }
     }
