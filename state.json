@@ -20,9 +20,9 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7724228004007644455",
+    "zopinfo": "7724288920510385441",
     "actualfrance_tv": "7639358693603118368",
-    "actualitetiktok61": "7724042812609580321",
+    "actualitetiktok61": "7724290247122554145",
     "actuchrono60": "7724008975737326887",
     "reclist": "7646688930988920097",
     "actuflashh": "7691346429910027552",
@@ -42,7 +42,7 @@
     "lejournal.actu2": "7724095521333300502",
     "en.bref_": "7724078263286484263",
     "509stories": "7711543395306573089",
-    "contrelaguerre": "7723728428737891623",
+    "contrelaguerre": "7724288199526370593",
     "actubrute_fr": "7697625816531766561",
     "actuone.tv1": "7724096192212192534",
     "actuenbref.tv": "7722224932763028775",
@@ -315,6 +315,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 7346,
+        "likes": 172,
+        "comments": 1,
+        "shares": 11
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7724288920510385441",
+      "url": "https://www.tiktok.com/@zopinfo/video/7724288920510385441",
+      "detected_at": "2026-12-28T09:46:22+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -327,10 +353,62 @@
         }
       ],
       "last_stats": {
-        "views": 218,
-        "likes": 11,
+        "views": 117,
+        "likes": 6,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "actualitetiktok61",
+      "video_id": "7724290247122554145",
+      "url": "https://www.tiktok.com/@actualitetiktok61/video/7724290247122554145",
+      "detected_at": "2026-12-28T09:51:23+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 130,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "contrelaguerre",
+      "video_id": "7724288199526370593",
+      "url": "https://www.tiktok.com/@contrelaguerre/video/7724288199526370593",
+      "detected_at": "2026-12-28T09:43:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 194,
+        "likes": 5,
+        "comments": 1,
+        "shares": 5
       }
     }
   ]
