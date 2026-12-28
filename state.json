@@ -47,7 +47,7 @@
     "actuone.tv1": "7724096192212192534",
     "actuenbref.tv": "7722224932763028775",
     "actuexpressfr0": "7696897356272258337",
-    "langlecurieux": "7722884651240705283",
+    "langlecurieux": "7724310495074815254",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
     "journalfrancetv": "7724225663145725223",
@@ -91,7 +91,7 @@
     "_alertesinfos_": "7548877178239192342",
     "actubrutefr": "7625713560387177750",
     "actualits.du.jour58": "7653476439332834593",
-    "acturium": "7724025850814893351",
+    "acturium": "7724312914793893153",
     "lecoin.info": "7637653352595131670",
     "actufrance.tv": "7717385889277693223",
     "le.journalrapide": "7639787351190834465",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "faits.divers.fr5",
-      "video_id": "7724235177219722535",
-      "url": "https://www.tiktok.com/@faits.divers.fr5/video/7724235177219722535",
-      "detected_at": "2026-12-28T06:18:13+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 20694,
-        "likes": 164,
-        "comments": 14,
-        "shares": 177
-      }
-    },
-    {
       "handle": "minutepeople.fr",
       "video_id": "7724274127317585191",
       "url": "https://www.tiktok.com/@minutepeople.fr/video/7724274127317585191",
@@ -341,7 +315,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -353,9 +327,9 @@
         }
       ],
       "last_stats": {
-        "views": 67,
-        "likes": 7,
-        "comments": 1,
+        "views": 263,
+        "likes": 18,
+        "comments": 4,
         "shares": 0
       }
     },
@@ -367,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 58,
-        "likes": 5,
+        "views": 635,
+        "likes": 19,
         "comments": 1,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -393,7 +367,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -405,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 147,
-        "likes": 3,
+        "views": 515,
+        "likes": 19,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     },
     {
@@ -419,7 +393,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -431,10 +405,10 @@
         }
       ],
       "last_stats": {
-        "views": 45,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 1695,
+        "likes": 32,
+        "comments": 9,
+        "shares": 2
       }
     },
     {
@@ -485,6 +459,58 @@
       "last_stats": {
         "views": 85,
         "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "langlecurieux",
+      "video_id": "7724310495074815254",
+      "url": "https://www.tiktok.com/@langlecurieux/video/7724310495074815254",
+      "detected_at": "2026-12-28T11:13:06+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 301,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "acturium",
+      "video_id": "7724312914793893153",
+      "url": "https://www.tiktok.com/@acturium/video/7724312914793893153",
+      "detected_at": "2026-12-28T11:19:15+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 287,
+        "likes": 12,
         "comments": 0,
         "shares": 0
       }
