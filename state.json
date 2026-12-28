@@ -47,7 +47,7 @@
     "actuone.tv1": "7724457130312486166",
     "actuenbref.tv": "7724413205103086881",
     "actuexpressfr0": "7696897356272258337",
-    "langlecurieux": "7724310495074815254",
+    "langlecurieux": "7724463063327395094",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
     "journalfrancetv": "7724416637364964647",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actuchrono60",
-      "video_id": "7724389471524752679",
-      "url": "https://www.tiktok.com/@actuchrono60/video/7724389471524752679",
-      "detected_at": "2026-12-28T16:16:19+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 12068,
-        "likes": 264,
-        "comments": 27,
-        "shares": 55
-      }
-    },
     {
       "handle": "actufrance_14",
       "video_id": "7724391950559890721",
@@ -553,7 +527,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -561,10 +535,10 @@
         }
       ],
       "last_stats": {
-        "views": 362,
-        "likes": 12,
-        "comments": 0,
-        "shares": 0
+        "views": 727,
+        "likes": 28,
+        "comments": 1,
+        "shares": 1
       }
     },
     {
@@ -887,7 +861,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -899,9 +873,9 @@
         }
       ],
       "last_stats": {
-        "views": 314,
-        "likes": 15,
-        "comments": 3,
+        "views": 1491,
+        "likes": 40,
+        "comments": 4,
         "shares": 0
       }
     },
@@ -1007,6 +981,32 @@
         "likes": 4,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "langlecurieux",
+      "video_id": "7724463063327395094",
+      "url": "https://www.tiktok.com/@langlecurieux/video/7724463063327395094",
+      "detected_at": "2026-12-28T21:04:56+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 45,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
