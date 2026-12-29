@@ -50,7 +50,7 @@
     "langlecurieux": "7724463063327395094",
     "actualoff_fr": "7669692052082265377",
     "franais3097": "7629779767809674518",
-    "journalfrancetv": "7724416637364964647",
+    "journalfrancetv": "7724585930106998055",
     "ora_418": "7708413510144871712",
     "actufrance36": "7724430830617021729",
     "france24infos": "7724437153517784353",
@@ -202,5 +202,32 @@
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
-  "pending": []
+  "pending": [
+    {
+      "handle": "journalfrancetv",
+      "video_id": "7724585930106998055",
+      "url": "https://www.tiktok.com/@journalfrancetv/video/7724585930106998055",
+      "detected_at": "2026-12-29T04:59:26+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ]
 }
