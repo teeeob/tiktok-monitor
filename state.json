@@ -198,37 +198,11 @@
     "franceflash4": "7724843433067564321",
     "franceactudirect1": "7724843895284124967",
     "elyainfo": "7724741609107115303",
-    "actufiles.fr": "7724128301131877665",
+    "actufiles.fr": "7724871091767823655",
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "france24infos",
-      "video_id": "7724793159435160871",
-      "url": "https://www.tiktok.com/@france24infos/video/7724793159435160871",
-      "detected_at": "2026-12-29T18:22:50+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 34732,
-        "likes": 421,
-        "comments": 59,
-        "shares": 56
-      }
-    },
     {
       "handle": "actualitedecryptee",
       "video_id": "7724797979177143585",
@@ -449,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -457,8 +431,8 @@
         }
       ],
       "last_stats": {
-        "views": 172,
-        "likes": 10,
+        "views": 218,
+        "likes": 12,
         "comments": 0,
         "shares": 0
       }
@@ -653,7 +627,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -665,8 +639,8 @@
         }
       ],
       "last_stats": {
-        "views": 130,
-        "likes": 3,
+        "views": 1003,
+        "likes": 10,
         "comments": 1,
         "shares": 2
       }
@@ -694,6 +668,32 @@
         "views": 28,
         "likes": 1,
         "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actufiles.fr",
+      "video_id": "7724871091767823655",
+      "url": "https://www.tiktok.com/@actufiles.fr/video/7724871091767823655",
+      "detected_at": "2026-12-29T23:25:18+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 34,
+        "likes": 7,
+        "comments": 1,
         "shares": 0
       }
     }
