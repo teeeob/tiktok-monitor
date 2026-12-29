@@ -197,64 +197,12 @@
     "storynewsfm": "7710951151411186976",
     "franceflash4": "7724436402577952033",
     "franceactudirect1": "7724437277950086433",
-    "elyainfo": "7724382026765208865",
+    "elyainfo": "7724741609107115303",
     "actufiles.fr": "7724128301131877665",
     "rembobine.film": "7714685627303824673",
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "unmomentactu",
-      "video_id": "7724661193276738849",
-      "url": "https://www.tiktok.com/@unmomentactu/video/7724661193276738849",
-      "detected_at": "2026-12-29T09:50:49+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 13268,
-        "likes": 294,
-        "comments": 8,
-        "shares": 47
-      }
-    },
-    {
-      "handle": "flashinfosoff",
-      "video_id": "7724663465402469671",
-      "url": "https://www.tiktok.com/@flashinfosoff/video/7724663465402469671",
-      "detected_at": "2026-12-29T09:59:40+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 18709,
-        "likes": 423,
-        "comments": 26,
-        "shares": 163
-      }
-    },
     {
       "handle": "acturium",
       "video_id": "7724668258678246689",
@@ -471,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,9 +431,9 @@
         }
       ],
       "last_stats": {
-        "views": 729,
-        "likes": 24,
-        "comments": 0,
+        "views": 6585,
+        "likes": 111,
+        "comments": 1,
         "shares": 3
       }
     },
@@ -497,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -509,9 +457,9 @@
         }
       ],
       "last_stats": {
-        "views": 38,
-        "likes": 6,
-        "comments": 2,
+        "views": 247,
+        "likes": 12,
+        "comments": 3,
         "shares": 0
       }
     },
@@ -523,7 +471,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -535,8 +483,8 @@
         }
       ],
       "last_stats": {
-        "views": 168,
-        "likes": 14,
+        "views": 399,
+        "likes": 24,
         "comments": 0,
         "shares": 0
       }
@@ -549,7 +497,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -561,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 36,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
+        "views": 13969,
+        "likes": 163,
+        "comments": 4,
+        "shares": 2
       }
     },
     {
@@ -589,6 +537,32 @@
       "last_stats": {
         "views": 24,
         "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "elyainfo",
+      "video_id": "7724741609107115303",
+      "url": "https://www.tiktok.com/@elyainfo/video/7724741609107115303",
+      "detected_at": "2026-12-29T15:02:51+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0
       }
