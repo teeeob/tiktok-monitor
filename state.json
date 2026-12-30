@@ -28,7 +28,7 @@
     "actuflashh": "7691346429910027552",
     "askyp.france": "7706770843677773088",
     "infofrance.tv": "7717431009150504231",
-    "mediaflix": "7724438176923667751",
+    "mediaflix": "7725102829689392423",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
     "actu_minute_info": "7725054370143849761",
@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "essiide",
-      "video_id": "7725021481243004193",
-      "url": "https://www.tiktok.com/@essiide/video/7725021481243004193",
-      "detected_at": "2026-12-30T09:08:52+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 8586,
-        "likes": 100,
-        "comments": 8,
-        "shares": 3
-      }
-    },
-    {
       "handle": "alerte.min",
       "video_id": "7725034529986989345",
       "url": "https://www.tiktok.com/@alerte.min/video/7725034529986989345",
@@ -371,7 +345,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -379,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 1611,
-        "likes": 14,
-        "comments": 1,
-        "shares": 2
+        "views": 9949,
+        "likes": 79,
+        "comments": 9,
+        "shares": 52
       }
     },
     {
@@ -397,7 +371,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -405,10 +379,10 @@
         }
       ],
       "last_stats": {
-        "views": 5657,
-        "likes": 79,
-        "comments": 2,
-        "shares": 58
+        "views": 16262,
+        "likes": 303,
+        "comments": 5,
+        "shares": 384
       }
     },
     {
@@ -423,7 +397,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -431,9 +405,9 @@
         }
       ],
       "last_stats": {
-        "views": 446,
-        "likes": 16,
-        "comments": 0,
+        "views": 793,
+        "likes": 23,
+        "comments": 1,
         "shares": 0
       }
     },
@@ -575,7 +549,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,10 +561,10 @@
         }
       ],
       "last_stats": {
-        "views": 101,
-        "likes": 9,
+        "views": 1723,
+        "likes": 28,
         "comments": 0,
-        "shares": 0
+        "shares": 2
       }
     },
     {
@@ -601,7 +575,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -613,10 +587,10 @@
         }
       ],
       "last_stats": {
-        "views": 135,
-        "likes": 6,
-        "comments": 0,
-        "shares": 1
+        "views": 1107,
+        "likes": 37,
+        "comments": 1,
+        "shares": 5
       }
     },
     {
@@ -624,6 +598,32 @@
       "video_id": "7725089606634343713",
       "url": "https://www.tiktok.com/@essiide/video/7725089606634343713",
       "detected_at": "2026-12-30T13:33:12+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 537,
+        "likes": 19,
+        "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "mediaflix",
+      "video_id": "7725102829689392423",
+      "url": "https://www.tiktok.com/@mediaflix/video/7725102829689392423",
+      "detected_at": "2026-12-30T14:24:32+00:00",
       "checks": [
         {
           "offset_h": 1,
@@ -639,9 +639,9 @@
         }
       ],
       "last_stats": {
-        "views": 189,
-        "likes": 12,
-        "comments": 2,
+        "views": 56,
+        "likes": 4,
+        "comments": 0,
         "shares": 0
       }
     }
