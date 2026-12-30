@@ -195,7 +195,7 @@
     "flashinfo49": "7725148351972281639",
     "misterclean09": "7712156353057328423",
     "storynewsfm": "7710951151411186976",
-    "franceflash4": "7724843433067564321",
+    "franceflash4": "7725182940606450977",
     "franceactudirect1": "7724843895284124967",
     "elyainfo": "7724741609107115303",
     "actufiles.fr": "7724871091767823655",
@@ -203,58 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "zopinfo",
-      "video_id": "7725109098794011937",
-      "url": "https://www.tiktok.com/@zopinfo/video/7725109098794011937",
-      "detected_at": "2026-12-30T14:48:50+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 10074,
-        "likes": 331,
-        "comments": 18,
-        "shares": 146
-      }
-    },
-    {
-      "handle": "faits.divers.fr5",
-      "video_id": "7725107155304713511",
-      "url": "https://www.tiktok.com/@faits.divers.fr5/video/7725107155304713511",
-      "detected_at": "2026-12-30T14:41:17+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4254,
-        "likes": 71,
-        "comments": 3,
-        "shares": 22
-      }
-    },
     {
       "handle": "actufrance70",
       "video_id": "7725117049596284193",
@@ -475,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,8 +431,8 @@
         }
       ],
       "last_stats": {
-        "views": 121,
-        "likes": 5,
+        "views": 238,
+        "likes": 7,
         "comments": 1,
         "shares": 2
       }
@@ -501,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,8 +457,8 @@
         }
       ],
       "last_stats": {
-        "views": 192,
-        "likes": 5,
+        "views": 315,
+        "likes": 7,
         "comments": 0,
         "shares": 0
       }
@@ -731,7 +679,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -743,8 +691,8 @@
         }
       ],
       "last_stats": {
-        "views": 188,
-        "likes": 0,
+        "views": 306,
+        "likes": 1,
         "comments": 0,
         "shares": 1
       }
@@ -799,6 +747,32 @@
         "likes": 7,
         "comments": 1,
         "shares": 1
+      }
+    },
+    {
+      "handle": "franceflash4",
+      "video_id": "7725182940606450977",
+      "url": "https://www.tiktok.com/@franceflash4/video/7725182940606450977",
+      "detected_at": "2026-12-30T19:35:22+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 216,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
