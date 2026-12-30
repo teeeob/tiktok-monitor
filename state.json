@@ -44,7 +44,7 @@
     "509stories": "7711543395306573089",
     "contrelaguerre": "7724645817344167201",
     "actubrute_fr": "7697625816531766561",
-    "actuone.tv1": "7724457130312486166",
+    "actuone.tv1": "7724996575298145558",
     "actuenbref.tv": "7724698300271594791",
     "actuexpressfr0": "7696897356272258337",
     "langlecurieux": "7724754589437889794",
@@ -185,7 +185,7 @@
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
     "tiktok.actu.tv": "7717395356065025319",
-    "actualitedecryptee": "7724797979177143585",
+    "actualitedecryptee": "7725002081794362657",
     "leradar_actu": "7722612833187400993",
     "l_information": "7717283423559175457",
     "actudirectt": "7722214115023801639",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "franceinfo43",
-      "video_id": "7724926710583495975",
-      "url": "https://www.tiktok.com/@franceinfo43/video/7724926710583495975",
-      "detected_at": "2026-12-30T03:01:09+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 9782,
-        "likes": 117,
-        "comments": 0,
-        "shares": 52
-      }
-    },
     {
       "handle": "kat_info",
       "video_id": "7724929000539196705",
@@ -356,6 +330,58 @@
         "views": 43,
         "likes": 3,
         "comments": 2,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "actuone.tv1",
+      "video_id": "7724996575298145558",
+      "url": "https://www.tiktok.com/@actuone.tv1/video/7724996575298145558",
+      "detected_at": "2026-12-30T07:33:43+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 203,
+        "likes": 10,
+        "comments": 1,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "actualitedecryptee",
+      "video_id": "7725002081794362657",
+      "url": "https://www.tiktok.com/@actualitedecryptee/video/7725002081794362657",
+      "detected_at": "2026-12-30T07:53:37+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 19,
+        "likes": 1,
+        "comments": 0,
         "shares": 0
       }
     }
