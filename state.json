@@ -20,7 +20,7 @@
     "coachdydy_business": "7664619038949100833",
     "coachdydy3.0": "7664617263466614048",
     "journalsudouest": "7700658436958178592",
-    "zopinfo": "7724977386135014695",
+    "zopinfo": "7725044743499042087",
     "actualfrance_tv": "7639358693603118368",
     "actualitetiktok61": "7724789179170721057",
     "actuchrono60": "7724721240543431969",
@@ -69,7 +69,7 @@
     "enbref33": "7667628668490894624",
     "infofrance.24": "7702159866802097440",
     "info20fr": "7724383991041674529",
-    "kat_info": "7724929000539196705",
+    "kat_info": "7725048772002155809",
     "pandadunet": "7665356751616609568",
     "actufrance_33": "7722039008934595879",
     "actu.le.fran843": "7655044164291169568",
@@ -125,7 +125,7 @@
     "jtmonde1": "7718762712863493409",
     "le_signalfr": "7710291133884026145",
     "bazar_clubfr": "7616428878394952982",
-    "alerte.min": "7725034529986989345",
+    "alerte.min": "7725046208904957223",
     "actu60seconds": "7696062032692514080",
     "actutv_france": "7708767873811991841",
     "remi4max": "7723686469390339361",
@@ -149,7 +149,7 @@
     "monsieur_salem": "7701431809762004256",
     "instantpeople": "7707169786832112929",
     "infoexpress35": "7702217911389228321",
-    "minutepeople.fr": "7724759104450759969",
+    "minutepeople.fr": "7725043016242629921",
     "lemondeact": "7724365933699009825",
     "actuplus_info": "7721097616490106151",
     "leradar.fr33": "7724851857327377703",
@@ -293,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,9 +301,9 @@
         }
       ],
       "last_stats": {
-        "views": 102,
-        "likes": 1,
-        "comments": 1,
+        "views": 239,
+        "likes": 2,
+        "comments": 2,
         "shares": 0
       }
     },
@@ -341,6 +341,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 344,
+        "likes": 17,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "zopinfo",
+      "video_id": "7725044743499042087",
+      "url": "https://www.tiktok.com/@zopinfo/video/7725044743499042087",
+      "detected_at": "2026-12-30T10:39:08+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -353,10 +379,88 @@
         }
       ],
       "last_stats": {
-        "views": 19,
-        "likes": 1,
+        "views": 225,
+        "likes": 16,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "kat_info",
+      "video_id": "7725048772002155809",
+      "url": "https://www.tiktok.com/@kat_info/video/7725048772002155809",
+      "detected_at": "2026-12-30T10:54:45+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 34,
+        "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "alerte.min",
+      "video_id": "7725046208904957223",
+      "url": "https://www.tiktok.com/@alerte.min/video/7725046208904957223",
+      "detected_at": "2026-12-30T10:44:51+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 208,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "minutepeople.fr",
+      "video_id": "7725043016242629921",
+      "url": "https://www.tiktok.com/@minutepeople.fr/video/7725043016242629921",
+      "detected_at": "2026-12-30T10:32:26+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 2292,
+        "likes": 97,
+        "comments": 1,
+        "shares": 6
       }
     }
   ]
