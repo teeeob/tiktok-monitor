@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actufiles.fr",
-      "video_id": "7724871091767823655",
-      "url": "https://www.tiktok.com/@actufiles.fr/video/7724871091767823655",
-      "detected_at": "2026-12-29T23:25:18+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 549,
-        "likes": 38,
-        "comments": 2,
-        "shares": 0
-      }
-    },
-    {
       "handle": "franceinfo43",
       "video_id": "7724926710583495975",
       "url": "https://www.tiktok.com/@franceinfo43/video/7724926710583495975",
@@ -263,7 +237,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -275,8 +249,8 @@
         }
       ],
       "last_stats": {
-        "views": 95,
-        "likes": 2,
+        "views": 407,
+        "likes": 5,
         "comments": 0,
         "shares": 0
       }
