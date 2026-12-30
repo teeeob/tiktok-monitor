@@ -52,7 +52,7 @@
     "franais3097": "7629779767809674518",
     "journalfrancetv": "7724959207157484839",
     "ora_418": "7708413510144871712",
-    "actufrance36": "7724756640498453793",
+    "actufrance36": "7724992660984974625",
     "france24infos": "7724793159435160871",
     "actusmad": "7614152772648176898",
     "monde_actu2": "7717652269868616993",
@@ -315,6 +315,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 606,
+        "likes": 17,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "actufrance36",
+      "video_id": "7724992660984974625",
+      "url": "https://www.tiktok.com/@actufrance36/video/7724992660984974625",
+      "detected_at": "2026-12-30T07:17:08+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -327,9 +353,9 @@
         }
       ],
       "last_stats": {
-        "views": 85,
+        "views": 43,
         "likes": 3,
-        "comments": 0,
+        "comments": 2,
         "shares": 0
       }
     }
