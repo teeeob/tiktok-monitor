@@ -53,7 +53,7 @@
     "journalfrancetv": "7725536641246432551",
     "ora_418": "7708413510144871712",
     "actufrance36": "7725417339558169889",
-    "france24infos": "7725212004209691943",
+    "france24infos": "7725544064740838689",
     "actusmad": "7614152772648176898",
     "monde_actu2": "7717652269868616993",
     "suziepress": "7675741773410389280",
@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "actu_minute_info",
-      "video_id": "7725464716641832231",
-      "url": "https://www.tiktok.com/@actu_minute_info/video/7725464716641832231",
-      "detected_at": "2026-12-31T13:48:52+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1011,
-        "likes": 20,
-        "comments": 1,
-        "shares": 7
-      }
-    },
-    {
-      "handle": "unmomentactu",
-      "video_id": "7725465295975910689",
-      "url": "https://www.tiktok.com/@unmomentactu/video/7725465295975910689",
-      "detected_at": "2026-12-31T13:51:03+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4150,
-        "likes": 63,
-        "comments": 0,
-        "shares": 7
-      }
-    },
-    {
       "handle": "actufiles.fr",
       "video_id": "7725474120753843495",
       "url": "https://www.tiktok.com/@actufiles.fr/video/7725474120753843495",
@@ -319,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 307,
-        "likes": 6,
-        "comments": 0,
-        "shares": 1
+        "views": 1755,
+        "likes": 17,
+        "comments": 2,
+        "shares": 5
       }
     },
     {
@@ -345,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -353,10 +301,10 @@
         }
       ],
       "last_stats": {
-        "views": 510,
-        "likes": 14,
-        "comments": 1,
-        "shares": 0
+        "views": 954,
+        "likes": 23,
+        "comments": 3,
+        "shares": 1
       }
     },
     {
@@ -471,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -483,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 14274,
+        "likes": 205,
+        "comments": 13,
+        "shares": 107
       }
     },
     {
@@ -497,7 +445,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -509,8 +457,8 @@
         }
       ],
       "last_stats": {
-        "views": 56,
-        "likes": 3,
+        "views": 83,
+        "likes": 6,
         "comments": 0,
         "shares": 0
       }
@@ -617,6 +565,32 @@
         "likes": 9,
         "comments": 0,
         "shares": 2
+      }
+    },
+    {
+      "handle": "france24infos",
+      "video_id": "7725544064740838689",
+      "url": "https://www.tiktok.com/@france24infos/video/7725544064740838689",
+      "detected_at": "2026-12-31T18:56:43+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 33,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
