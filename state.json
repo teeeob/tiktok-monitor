@@ -31,7 +31,7 @@
     "mediaflix": "7725102829689392423",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
-    "actu_minute_info": "7725054370143849761",
+    "actu_minute_info": "7725464716641832231",
     "actufranceplus": "7675734936652975393",
     "actu_tv": "7627243916009409794",
     "neuf.officiel": "7725124945134570791",
@@ -100,7 +100,7 @@
     "la.france.avenir2026": "7635227515635731734",
     "laminuteactu.tv": "7643465349840538912",
     "oeil_global_news": "7716366327774006567",
-    "unmomentactu": "7725081582914112801",
+    "unmomentactu": "7725465295975910689",
     "franceecho": "7715566461384707361",
     "franceavifactu": "7655787451516079392",
     "adrenatv.france": "7634530119930973442",
@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "essiide",
-      "video_id": "7725384669520334113",
-      "url": "https://www.tiktok.com/@essiide/video/7725384669520334113",
-      "detected_at": "2026-12-31T08:38:23+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4163,
-        "likes": 205,
-        "comments": 3,
-        "shares": 12
-      }
-    },
-    {
-      "handle": "zopinfo",
-      "video_id": "7725391124377980193",
-      "url": "https://www.tiktok.com/@zopinfo/video/7725391124377980193",
-      "detected_at": "2026-12-31T09:03:23+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 4035,
-        "likes": 45,
-        "comments": 0,
-        "shares": 52
-      }
-    },
-    {
       "handle": "actualitedecryptee",
       "video_id": "7725412964496411943",
       "url": "https://www.tiktok.com/@actualitedecryptee/video/7725412964496411943",
@@ -293,7 +241,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -301,8 +249,8 @@
         }
       ],
       "last_stats": {
-        "views": 156,
-        "likes": 4,
+        "views": 316,
+        "likes": 5,
         "comments": 1,
         "shares": 4
       }
@@ -319,7 +267,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,10 +275,10 @@
         }
       ],
       "last_stats": {
-        "views": 788,
-        "likes": 21,
+        "views": 1450,
+        "likes": 32,
         "comments": 2,
-        "shares": 5
+        "shares": 16
       }
     },
     {
@@ -367,7 +315,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,10 +327,10 @@
         }
       ],
       "last_stats": {
-        "views": 96,
-        "likes": 5,
+        "views": 1146,
+        "likes": 23,
         "comments": 0,
-        "shares": 0
+        "shares": 4
       }
     },
     {
@@ -393,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -405,10 +353,10 @@
         }
       ],
       "last_stats": {
-        "views": 121,
-        "likes": 10,
-        "comments": 1,
-        "shares": 1
+        "views": 2221,
+        "likes": 65,
+        "comments": 5,
+        "shares": 6
       }
     },
     {
@@ -435,6 +383,58 @@
         "likes": 1,
         "comments": 1,
         "shares": 0
+      }
+    },
+    {
+      "handle": "actu_minute_info",
+      "video_id": "7725464716641832231",
+      "url": "https://www.tiktok.com/@actu_minute_info/video/7725464716641832231",
+      "detected_at": "2026-12-31T13:48:52+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 82,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "unmomentactu",
+      "video_id": "7725465295975910689",
+      "url": "https://www.tiktok.com/@unmomentactu/video/7725465295975910689",
+      "detected_at": "2026-12-31T13:51:03+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 98,
+        "likes": 8,
+        "comments": 0,
+        "shares": 1
       }
     }
   ]
