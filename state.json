@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "france24actu",
-      "video_id": "7725216244714065191",
-      "url": "https://www.tiktok.com/@france24actu/video/7725216244714065191",
-      "detected_at": "2026-12-30T21:44:38+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 11301,
-        "likes": 134,
-        "comments": 6,
-        "shares": 142
-      }
-    },
-    {
       "handle": "contrelaguerre",
       "video_id": "7725226176553192743",
       "url": "https://www.tiktok.com/@contrelaguerre/video/7725226176553192743",
@@ -367,7 +341,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -379,8 +353,8 @@
         }
       ],
       "last_stats": {
-        "views": 39,
-        "likes": 1,
+        "views": 133,
+        "likes": 4,
         "comments": 1,
         "shares": 0
       }
