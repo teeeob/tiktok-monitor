@@ -68,7 +68,7 @@
     "breaking3": "7722408109662063911",
     "enbref33": "7667628668490894624",
     "infofrance.24": "7702159866802097440",
-    "info20fr": "7725157734227774759",
+    "info20fr": "7725484233770241313",
     "kat_info": "7725314410419391783",
     "pandadunet": "7665356751616609568",
     "actufrance_33": "7722039008934595879",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actualitedecryptee",
-      "video_id": "7725412964496411943",
-      "url": "https://www.tiktok.com/@actualitedecryptee/video/7725412964496411943",
-      "detected_at": "2026-12-31T10:28:05+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 338,
-        "likes": 8,
-        "comments": 3,
-        "shares": 1
-      }
-    },
     {
       "handle": "c.quoi.fr",
       "video_id": "7725418671849409831",
@@ -445,6 +419,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 61,
+        "likes": 7,
+        "comments": 1,
+        "shares": 3
+      }
+    },
+    {
+      "handle": "info20fr",
+      "video_id": "7725484233770241313",
+      "url": "https://www.tiktok.com/@info20fr/video/7725484233770241313",
+      "detected_at": "2026-12-31T15:04:34+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -457,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 25,
-        "likes": 3,
+        "views": 88,
+        "likes": 4,
         "comments": 0,
-        "shares": 1
+        "shares": 0
       }
     }
   ]
