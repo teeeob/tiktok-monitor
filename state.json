@@ -204,58 +204,6 @@
   },
   "pending": [
     {
-      "handle": "zopinfo",
-      "video_id": "7725508503296544039",
-      "url": "https://www.tiktok.com/@zopinfo/video/7725508503296544039",
-      "detected_at": "2026-12-31T16:38:43+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1673,
-        "likes": 16,
-        "comments": 0,
-        "shares": 10
-      }
-    },
-    {
-      "handle": "essiide",
-      "video_id": "7725511266814430503",
-      "url": "https://www.tiktok.com/@essiide/video/7725511266814430503",
-      "detected_at": "2026-12-31T16:49:27+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1136,
-        "likes": 36,
-        "comments": 1,
-        "shares": 4
-      }
-    },
-    {
       "handle": "francedecouvertes",
       "video_id": "7725515589808114983",
       "url": "https://www.tiktok.com/@francedecouvertes/video/7725515589808114983",
@@ -475,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,10 +431,10 @@
         }
       ],
       "last_stats": {
-        "views": 5550,
-        "likes": 80,
-        "comments": 1,
-        "shares": 3
+        "views": 15850,
+        "likes": 157,
+        "comments": 5,
+        "shares": 28
       }
     },
     {
@@ -575,7 +523,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -587,7 +535,7 @@
         }
       ],
       "last_stats": {
-        "views": 49,
+        "views": 98,
         "likes": 2,
         "comments": 1,
         "shares": 0
