@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "journalfrancetv",
-      "video_id": "7725716600732519713",
-      "url": "https://www.tiktok.com/@journalfrancetv/video/7725716600732519713",
-      "detected_at": "2027-01-01T06:06:48+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 12912,
-        "likes": 154,
-        "comments": 2,
-        "shares": 43
-      }
-    },
-    {
       "handle": "zopinfo",
       "video_id": "7725753588072320289",
       "url": "https://www.tiktok.com/@zopinfo/video/7725753588072320289",
@@ -241,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -249,10 +223,10 @@
         }
       ],
       "last_stats": {
-        "views": 446,
-        "likes": 11,
+        "views": 709,
+        "likes": 12,
         "comments": 1,
-        "shares": 0
+        "shares": 1
       }
     }
   ]
