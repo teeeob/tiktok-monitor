@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "france24infos",
-      "video_id": "7725544064740838689",
-      "url": "https://www.tiktok.com/@france24infos/video/7725544064740838689",
-      "detected_at": "2026-12-31T18:56:43+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 15850,
-        "likes": 157,
-        "comments": 5,
-        "shares": 28
-      }
-    },
-    {
       "handle": "zopinfo",
       "video_id": "7725547261148581153",
       "url": "https://www.tiktok.com/@zopinfo/video/7725547261148581153",
@@ -319,7 +293,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -327,8 +301,8 @@
         }
       ],
       "last_stats": {
-        "views": 98,
-        "likes": 2,
+        "views": 191,
+        "likes": 5,
         "comments": 1,
         "shares": 0
       }
