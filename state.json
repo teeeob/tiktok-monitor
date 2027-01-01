@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "france.horizon",
-      "video_id": "7725573862271880481",
-      "url": "https://www.tiktok.com/@france.horizon/video/7725573862271880481",
-      "detected_at": "2026-12-31T20:52:21+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 191,
-        "likes": 5,
-        "comments": 1,
-        "shares": 0
-      }
-    },
-    {
       "handle": "kat_info",
       "video_id": "7725582553280744737",
       "url": "https://www.tiktok.com/@kat_info/video/7725582553280744737",
@@ -263,7 +237,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -275,10 +249,10 @@
         }
       ],
       "last_stats": {
-        "views": 81,
-        "likes": 1,
+        "views": 191,
+        "likes": 4,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       }
     }
   ]
