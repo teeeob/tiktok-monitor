@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "kat_info",
-      "video_id": "7725683674699648295",
-      "url": "https://www.tiktok.com/@kat_info/video/7725683674699648295",
-      "detected_at": "2027-01-01T03:58:45+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 3501,
-        "likes": 41,
-        "comments": 2,
-        "shares": 19
-      }
-    },
-    {
       "handle": "zopinfo",
       "video_id": "7725710529817300257",
       "url": "https://www.tiktok.com/@zopinfo/video/7725710529817300257",
@@ -241,7 +215,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -249,10 +223,10 @@
         }
       ],
       "last_stats": {
-        "views": 1439,
-        "likes": 26,
+        "views": 5382,
+        "likes": 82,
         "comments": 0,
-        "shares": 11
+        "shares": 84
       }
     },
     {
