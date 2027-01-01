@@ -31,7 +31,7 @@
     "mediaflix": "7725102829689392423",
     "actu_brut.fr": "7678679027103599905",
     "tiktok.ragot": "7711351823872855329",
-    "actu_minute_info": "7725533088285052199",
+    "actu_minute_info": "7725856054197669153",
     "actufranceplus": "7675734936652975393",
     "actu_tv": "7627243916009409794",
     "neuf.officiel": "7725124945134570791",
@@ -155,7 +155,7 @@
     "leradar.fr33": "7725200013474696487",
     "lepointactuu": "7704694550404566305",
     "logikinfo": "7696790052050881814",
-    "faits.divers.fr5": "7725516768315198753",
+    "faits.divers.fr5": "7725855682951499041",
     "qur__6yy": "7705353751208430881",
     "info.direct44": "7717439036897430823",
     "hgdjvnfei18": "7719869419282877729",
@@ -241,7 +241,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -249,10 +249,10 @@
         }
       ],
       "last_stats": {
-        "views": 3969,
-        "likes": 60,
-        "comments": 2,
-        "shares": 44
+        "views": 9784,
+        "likes": 129,
+        "comments": 7,
+        "shares": 121
       }
     },
     {
@@ -409,6 +409,58 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
+      }
+    },
+    {
+      "handle": "actu_minute_info",
+      "video_id": "7725856054197669153",
+      "url": "https://www.tiktok.com/@actu_minute_info/video/7725856054197669153",
+      "detected_at": "2027-01-01T15:07:27+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 214,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "handle": "faits.divers.fr5",
+      "video_id": "7725855682951499041",
+      "url": "https://www.tiktok.com/@faits.divers.fr5/video/7725855682951499041",
+      "detected_at": "2027-01-01T15:06:01+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 312,
+        "likes": 6,
+        "comments": 0,
+        "shares": 1
       }
     }
   ]
