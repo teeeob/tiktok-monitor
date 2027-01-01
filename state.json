@@ -180,7 +180,7 @@
     "flashinfosoff": "7724753537804143905",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7722492451197422881",
-    "actufrance70": "7725117049596284193",
+    "actufrance70": "7725936260740582689",
     "faisdivers.fr": "7720382586719276327",
     "lefil.info": "7708471861562117398",
     "efraim.actu": "7715083394132102439",
@@ -203,58 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actu_minute_info",
-      "video_id": "7725856054197669153",
-      "url": "https://www.tiktok.com/@actu_minute_info/video/7725856054197669153",
-      "detected_at": "2027-01-01T15:07:27+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 2706,
-        "likes": 22,
-        "comments": 0,
-        "shares": 23
-      }
-    },
-    {
-      "handle": "faits.divers.fr5",
-      "video_id": "7725855682951499041",
-      "url": "https://www.tiktok.com/@faits.divers.fr5/video/7725855682951499041",
-      "detected_at": "2027-01-01T15:06:01+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 6210,
-        "likes": 72,
-        "comments": 1,
-        "shares": 14
-      }
-    },
     {
       "handle": "c.quoi.fr",
       "video_id": "7725868289640942881",
@@ -475,7 +423,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -483,8 +431,8 @@
         }
       ],
       "last_stats": {
-        "views": 129,
-        "likes": 5,
+        "views": 225,
+        "likes": 8,
         "comments": 1,
         "shares": 0
       }
@@ -501,7 +449,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -509,10 +457,10 @@
         }
       ],
       "last_stats": {
-        "views": 4432,
-        "likes": 72,
-        "comments": 2,
-        "shares": 11
+        "views": 5251,
+        "likes": 86,
+        "comments": 3,
+        "shares": 15
       }
     },
     {
@@ -553,7 +501,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -561,10 +509,10 @@
         }
       ],
       "last_stats": {
-        "views": 2087,
-        "likes": 40,
-        "comments": 2,
-        "shares": 11
+        "views": 6579,
+        "likes": 96,
+        "comments": 9,
+        "shares": 21
       }
     },
     {
@@ -731,7 +679,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -743,10 +691,10 @@
         }
       ],
       "last_stats": {
-        "views": 34,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
+        "views": 5345,
+        "likes": 34,
+        "comments": 2,
+        "shares": 4
       }
     },
     {
@@ -799,6 +747,32 @@
         "likes": 51,
         "comments": 7,
         "shares": 6
+      }
+    },
+    {
+      "handle": "actufrance70",
+      "video_id": "7725936260740582689",
+      "url": "https://www.tiktok.com/@actufrance70/video/7725936260740582689",
+      "detected_at": "2027-01-01T20:18:40+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
+          "done": false
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 45,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
       }
     }
   ]
