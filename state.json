@@ -176,7 +176,7 @@
     "francemonde1": "7725532024936615207",
     "decouverteschoc": "7683917464182344992",
     "actu24h00": "7716236494058360097",
-    "linfo24h00": "7709465861785947425",
+    "linfo24h00": "7721341062127701281",
     "flashinfosoff": "7724753537804143905",
     "actupasnet": "7717340662227586337",
     "actualiflash": "7722492451197422881",
@@ -203,32 +203,6 @@
     "nextenews": "7717638629975199009"
   },
   "pending": [
-    {
-      "handle": "actuplus_info",
-      "video_id": "7726130285376474401",
-      "url": "https://www.tiktok.com/@actuplus_info/video/7726130285376474401",
-      "detected_at": "2027-01-02T08:51:49+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 299,
-        "likes": 3,
-        "comments": 1,
-        "shares": 0
-      }
-    },
     {
       "handle": "remi4max",
       "video_id": "7726146020173679911",
@@ -445,7 +419,7 @@
       "checks": [
         {
           "offset_h": 1,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 3,
@@ -457,9 +431,9 @@
         }
       ],
       "last_stats": {
-        "views": 148,
-        "likes": 5,
-        "comments": 0,
+        "views": 342,
+        "likes": 8,
+        "comments": 2,
         "shares": 7
       }
     }
