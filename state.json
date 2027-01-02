@@ -192,7 +192,7 @@
     "info.decodeur": "7715510086117936423",
     "brokeconomie": "7712079487835524374",
     "noxium.fr": "7716116234068069665",
-    "flashinfo49": "7726232708053060903",
+    "flashinfo49": "7726254381972131105",
     "misterclean09": "7712156353057328423",
     "storynewsfm": "7710951151411186976",
     "franceflash4": "7726170168266673447",
@@ -227,32 +227,6 @@
         "likes": 90,
         "comments": 19,
         "shares": 20
-      }
-    },
-    {
-      "handle": "en.bref_",
-      "video_id": "7726179923693456673",
-      "url": "https://www.tiktok.com/@en.bref_/video/7726179923693456673",
-      "detected_at": "2027-01-02T12:04:15+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 1058,
-        "likes": 83,
-        "comments": 12,
-        "shares": 11
       }
     },
     {
@@ -575,6 +549,32 @@
       "checks": [
         {
           "offset_h": 1,
+          "done": true
+        },
+        {
+          "offset_h": 3,
+          "done": false
+        },
+        {
+          "offset_h": 5,
+          "done": false
+        }
+      ],
+      "last_stats": {
+        "views": 535,
+        "likes": 17,
+        "comments": 0,
+        "shares": 1
+      }
+    },
+    {
+      "handle": "flashinfo49",
+      "video_id": "7726254381972131105",
+      "url": "https://www.tiktok.com/@flashinfo49/video/7726254381972131105",
+      "detected_at": "2027-01-02T16:53:08+00:00",
+      "checks": [
+        {
+          "offset_h": 1,
           "done": false
         },
         {
@@ -587,8 +587,8 @@
         }
       ],
       "last_stats": {
-        "views": 145,
-        "likes": 6,
+        "views": 118,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       }
