@@ -204,32 +204,6 @@
   },
   "pending": [
     {
-      "handle": "faits.divers.fr5",
-      "video_id": "7726075813543578913",
-      "url": "https://www.tiktok.com/@faits.divers.fr5/video/7726075813543578913",
-      "detected_at": "2027-01-02T05:21:03+00:00",
-      "checks": [
-        {
-          "offset_h": 1,
-          "done": true
-        },
-        {
-          "offset_h": 3,
-          "done": true
-        },
-        {
-          "offset_h": 5,
-          "done": false
-        }
-      ],
-      "last_stats": {
-        "views": 6715,
-        "likes": 91,
-        "comments": 11,
-        "shares": 23
-      }
-    },
-    {
       "handle": "zopinfo",
       "video_id": "7726081152817155361",
       "url": "https://www.tiktok.com/@zopinfo/video/7726081152817155361",
@@ -267,7 +241,7 @@
         },
         {
           "offset_h": 3,
-          "done": false
+          "done": true
         },
         {
           "offset_h": 5,
@@ -275,10 +249,10 @@
         }
       ],
       "last_stats": {
-        "views": 1032,
-        "likes": 8,
+        "views": 1984,
+        "likes": 16,
         "comments": 0,
-        "shares": 1
+        "shares": 9
       }
     },
     {
